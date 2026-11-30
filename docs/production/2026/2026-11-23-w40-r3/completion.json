@@ -1,0 +1,39 @@
+{
+ "owner": "Claude",
+ "production_status": "LIVE_DASHBOARD_VERIFIED",
+ "release_id": "2026-11-23-w40-r3",
+ "supersedes": "2026-11-23-w40-r2",
+ "decision": "Patrick, 30 Nov 2026: Prizmic replaced Paul at CHAN after Roland-Garros; recompute totals from 8 June 2026 (week 16)",
+ "data_commit_sha": "e9837f5",
+ "dashboard_commit_sha": "e9837f5",
+ "dashboard_url": "https://peozenou.github.io/race/2026/",
+ "live_data_sha256": {
+  "calendar": "a5b40cae611cf05229e6b7b572c035e7f19ec081a881804c64b611cdc7c9ba1a",
+  "hebdo": "03827002b51b83fd7e8014ef4b04175a4f57032afd5c61ac2a3bdf93e935c390",
+  "joueurs": "0495821af12f46cb1ec7e8e952e41f5f4331481264da2101c211ed89f3697cb6",
+  "matches": "4033a77ee9660bca4c2d936b9647c7afe19a152126f2561d34f3438ed0dd3930",
+  "players": "3c447e75eec2c548f566fb5e3816d371c06ea7479b807a63454e9278377ea40b",
+  "team_colors": "3ee69192269cf441b532cbeb47432effae3f202e1d02707ede686718ab315ca7"
+ },
+ "build_data_version": "8e85947099b9",
+ "live_data_version": "8e85947099b9",
+ "live_week": 40,
+ "final_totals": {
+  "CHEF": 19334,
+  "DOC": 18151,
+  "CHAN": 17765,
+  "PAT": 14613,
+  "JULES": 11912
+ },
+ "pages_run": "46415146602",
+ "ui_checks_verified": "header, standings, 30 lineup lines incl. Paul/Prizmic, transfers note, Mercato tab (desktop and 390 px), no page errors",
+ "live_verified_at": "2026-11-30T12:05:48Z",
+ "source_evidence_sha256": {
+  "tennisabstract DinoPrizmic player-classic (2026-11-30)": "b18a3d2faa6be300ad5ef2de6459749fca6af6f2d63700e2b6570a148c15d49e",
+  "tennisexplorer race 2026-06-08 p1": "70d265f3f7e3deb03a7f3a714cf8e9635e58cb2a881792e55c2a8b58edfe0f90",
+  "tennisexplorer race 2026-06-08 p2": "fa95c42930eff3b4e653f7c4d0ff2b31d9bc1f6314e137b65d6da8efcab6ee24",
+  "tennisexplorer race 2026-11-23 p2": "f3d7d35c664354e8d51f669da96648283453346daf392aa6c7741064f2e7f0a4",
+  "tennisexplorer atp 2026-11-23 p2": "bcfe1eae93342300d3f05f985c61b6176c7cffe5478d2f176246c22304110230",
+  "tennisabstract atp_elo_ratings (last update 2026-11-23)": "a53f7aeb3fcde4782a5a9806c662702320e0e29a2e7de83f5636ca27bba96197"
+ }
+}
