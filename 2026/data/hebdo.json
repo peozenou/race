@@ -739,9 +739,9 @@
 "week": 18,
 "date": "2026-06-22",
 "team": "CHAN",
-"race": 10405,
-"duels": 150,
-"total": 10555
+"race": 10075,
+"duels": 145,
+"total": 10220
 },
 {
 "week": 18,
@@ -779,9 +779,9 @@
 "week": 19,
 "date": "2026-06-29",
 "team": "CHAN",
-"race": 10445,
-"duels": 150,
-"total": 10595
+"race": 10115,
+"duels": 145,
+"total": 10260
 },
 {
 "week": 19,
@@ -819,9 +819,9 @@
 "week": 20,
 "date": "2026-07-06",
 "team": "CHAN",
-"race": 10445,
-"duels": 150,
-"total": 10595
+"race": 10115,
+"duels": 145,
+"total": 10260
 },
 {
 "week": 20,
@@ -859,9 +859,9 @@
 "week": 21,
 "date": "2026-07-13",
 "team": "CHAN",
-"race": 10690,
-"duels": 150,
-"total": 10840
+"race": 10310,
+"duels": 145,
+"total": 10455
 },
 {
 "week": 21,
@@ -899,9 +899,9 @@
 "week": 22,
 "date": "2026-07-20",
 "team": "CHAN",
-"race": 10690,
-"duels": 150,
-"total": 10840
+"race": 10335,
+"duels": 145,
+"total": 10480
 },
 {
 "week": 22,
@@ -939,9 +939,9 @@
 "week": 23,
 "date": "2026-07-27",
 "team": "CHAN",
-"race": 10790,
-"duels": 150,
-"total": 10940
+"race": 10435,
+"duels": 145,
+"total": 10580
 },
 {
 "week": 23,
@@ -979,9 +979,9 @@
 "week": 24,
 "date": "2026-08-03",
 "team": "CHAN",
-"race": 10975,
-"duels": 150,
-"total": 11125
+"race": 10610,
+"duels": 145,
+"total": 10755
 },
 {
 "week": 24,
@@ -1019,9 +1019,9 @@
 "week": 25,
 "date": "2026-08-10",
 "team": "CHAN",
-"race": 10975,
-"duels": 150,
-"total": 11125
+"race": 10610,
+"duels": 145,
+"total": 10755
 },
 {
 "week": 25,
@@ -1044,8 +1044,8 @@
 "date": "2026-08-17",
 "team": "PAT",
 "race": 9502,
-"duels": 105,
-"total": 9607
+"duels": 100,
+"total": 9602
 },
 {
 "week": 26,
@@ -1059,9 +1059,9 @@
 "week": 26,
 "date": "2026-08-17",
 "team": "CHAN",
-"race": 11405,
-"duels": 150,
-"total": 11555
+"race": 10960,
+"duels": 145,
+"total": 11105
 },
 {
 "week": 26,
@@ -1084,24 +1084,24 @@
 "date": "2026-08-24",
 "team": "PAT",
 "race": 9552,
-"duels": 105,
-"total": 9657
+"duels": 100,
+"total": 9652
 },
 {
 "week": 27,
 "date": "2026-08-24",
 "team": "DOC",
 "race": 12984,
-"duels": 145,
-"total": 13129
+"duels": 140,
+"total": 13124
 },
 {
 "week": 27,
 "date": "2026-08-24",
 "team": "CHAN",
-"race": 11605,
-"duels": 155,
-"total": 11760
+"race": 11010,
+"duels": 145,
+"total": 11155
 },
 {
 "week": 27,
@@ -1124,24 +1124,24 @@
 "date": "2026-08-31",
 "team": "PAT",
 "race": 9602,
-"duels": 105,
-"total": 9707
+"duels": 100,
+"total": 9702
 },
 {
 "week": 28,
 "date": "2026-08-31",
 "team": "DOC",
 "race": 13022,
-"duels": 145,
-"total": 13167
+"duels": 140,
+"total": 13162
 },
 {
 "week": 28,
 "date": "2026-08-31",
 "team": "CHAN",
-"race": 11735,
-"duels": 155,
-"total": 11890
+"race": 11140,
+"duels": 145,
+"total": 11285
 },
 {
 "week": 28,
@@ -1164,24 +1164,24 @@
 "date": "2026-09-07",
 "team": "PAT",
 "race": 9602,
-"duels": 105,
-"total": 9707
+"duels": 100,
+"total": 9702
 },
 {
 "week": 29,
 "date": "2026-09-07",
 "team": "DOC",
 "race": 13022,
-"duels": 145,
-"total": 13167
+"duels": 140,
+"total": 13162
 },
 {
 "week": 29,
 "date": "2026-09-07",
 "team": "CHAN",
-"race": 11735,
-"duels": 155,
-"total": 11890
+"race": 11140,
+"duels": 145,
+"total": 11285
 },
 {
 "week": 29,
@@ -1204,24 +1204,24 @@
 "date": "2026-09-14",
 "team": "PAT",
 "race": 11502,
-"duels": 125,
-"total": 11627
+"duels": 120,
+"total": 11622
 },
 {
 "week": 30,
 "date": "2026-09-14",
 "team": "DOC",
 "race": 15294,
-"duels": 120,
-"total": 15414
+"duels": 115,
+"total": 15409
 },
 {
 "week": 30,
 "date": "2026-09-14",
 "team": "CHAN",
-"race": 12905,
-"duels": 145,
-"total": 13050
+"race": 12160,
+"duels": 130,
+"total": 12290
 },
 {
 "week": 30,
@@ -1244,8 +1244,8 @@
 "date": "2026-09-21",
 "team": "PAT",
 "race": 11627,
-"duels": 130,
-"total": 11757
+"duels": 125,
+"total": 11752
 },
 {
 "week": 31,
@@ -1259,9 +1259,9 @@
 "week": 31,
 "date": "2026-09-21",
 "team": "CHAN",
-"race": 12905,
-"duels": 155,
-"total": 13060
+"race": 12160,
+"duels": 140,
+"total": 12300
 },
 {
 "week": 31,
@@ -1284,8 +1284,8 @@
 "date": "2026-09-28",
 "team": "PAT",
 "race": 11629,
-"duels": 140,
-"total": 11769
+"duels": 135,
+"total": 11764
 },
 {
 "week": 32,
@@ -1299,9 +1299,9 @@
 "week": 32,
 "date": "2026-09-28",
 "team": "CHAN",
-"race": 12995,
-"duels": 160,
-"total": 13155
+"race": 12285,
+"duels": 145,
+"total": 12430
 },
 {
 "week": 32,
@@ -1324,8 +1324,8 @@
 "date": "2026-10-05",
 "team": "PAT",
 "race": 11841,
-"duels": 145,
-"total": 11986
+"duels": 140,
+"total": 11981
 },
 {
 "week": 33,
@@ -1339,9 +1339,9 @@
 "week": 33,
 "date": "2026-10-05",
 "team": "CHAN",
-"race": 13595,
-"duels": 170,
-"total": 13765
+"race": 12885,
+"duels": 155,
+"total": 13040
 },
 {
 "week": 33,
@@ -1364,8 +1364,8 @@
 "date": "2026-10-12",
 "team": "PAT",
 "race": 11841,
-"duels": 145,
-"total": 11986
+"duels": 140,
+"total": 11981
 },
 {
 "week": 34,
@@ -1379,9 +1379,9 @@
 "week": 34,
 "date": "2026-10-12",
 "team": "CHAN",
-"race": 13595,
-"duels": 170,
-"total": 13765
+"race": 12885,
+"duels": 155,
+"total": 13040
 },
 {
 "week": 34,
@@ -1404,8 +1404,8 @@
 "date": "2026-10-19",
 "team": "PAT",
 "race": 12471,
-"duels": 145,
-"total": 12616
+"duels": 140,
+"total": 12611
 },
 {
 "week": 35,
@@ -1419,9 +1419,9 @@
 "week": 35,
 "date": "2026-10-19",
 "team": "CHAN",
-"race": 14455,
-"duels": 170,
-"total": 14625
+"race": 13545,
+"duels": 155,
+"total": 13700
 },
 {
 "week": 35,
@@ -1444,24 +1444,24 @@
 "date": "2026-10-26",
 "team": "PAT",
 "race": 12509,
-"duels": 145,
-"total": 12654
+"duels": 140,
+"total": 12649
 },
 {
 "week": 36,
 "date": "2026-10-26",
 "team": "DOC",
 "race": 16268,
-"duels": 140,
-"total": 16408
+"duels": 135,
+"total": 16403
 },
 {
 "week": 36,
 "date": "2026-10-26",
 "team": "CHAN",
-"race": 14825,
-"duels": 175,
-"total": 15000
+"race": 13825,
+"duels": 160,
+"total": 13985
 },
 {
 "week": 36,
@@ -1484,24 +1484,24 @@
 "date": "2026-11-02",
 "team": "PAT",
 "race": 12993,
-"duels": 150,
-"total": 13143
+"duels": 145,
+"total": 13138
 },
 {
 "week": 37,
 "date": "2026-11-02",
 "team": "DOC",
 "race": 16800,
-"duels": 150,
-"total": 16950
+"duels": 145,
+"total": 16945
 },
 {
 "week": 37,
 "date": "2026-11-02",
 "team": "CHAN",
-"race": 15755,
-"duels": 185,
-"total": 15940
+"race": 14720,
+"duels": 165,
+"total": 14885
 },
 {
 "week": 37,
@@ -1524,24 +1524,24 @@
 "date": "2026-11-09",
 "team": "PAT",
 "race": 14053,
-"duels": 160,
-"total": 14213
+"duels": 150,
+"total": 14203
 },
 {
 "week": 38,
 "date": "2026-11-09",
 "team": "DOC",
 "race": 16971,
-"duels": 155,
-"total": 17126
+"duels": 150,
+"total": 17121
 },
 {
 "week": 38,
 "date": "2026-11-09",
 "team": "CHAN",
-"race": 16875,
-"duels": 205,
-"total": 17080
+"race": 15650,
+"duels": 185,
+"total": 15835
 },
 {
 "week": 38,
@@ -1564,24 +1564,24 @@
 "date": "2026-11-16",
 "team": "PAT",
 "race": 14053,
-"duels": 165,
-"total": 14218
+"duels": 155,
+"total": 14208
 },
 {
 "week": 39,
 "date": "2026-11-16",
 "team": "DOC",
 "race": 16971,
-"duels": 170,
-"total": 17141
+"duels": 165,
+"total": 17136
 },
 {
 "week": 39,
 "date": "2026-11-16",
 "team": "CHAN",
-"race": 16875,
-"duels": 205,
-"total": 17080
+"race": 15650,
+"duels": 185,
+"total": 15835
 },
 {
 "week": 39,
@@ -1604,24 +1604,24 @@
 "date": "2026-11-23",
 "team": "PAT",
 "race": 14453,
-"duels": 170,
-"total": 14623
+"duels": 160,
+"total": 14613
 },
 {
 "week": 40,
 "date": "2026-11-23",
 "team": "DOC",
 "race": 17971,
-"duels": 185,
-"total": 18156
+"duels": 180,
+"total": 18151
 },
 {
 "week": 40,
 "date": "2026-11-23",
 "team": "CHAN",
-"race": 18775,
-"duels": 235,
-"total": 19010
+"race": 17550,
+"duels": 215,
+"total": 17765
 },
 {
 "week": 40,

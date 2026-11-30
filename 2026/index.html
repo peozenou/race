@@ -4,23 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="data-version" content="fed23d76429e">
+  <meta name="data-version" content="8e85947099b9">
   <title>THE RACE 2026 — Bilan 40e semaine</title>
   <meta name="description" content="Classement après la semaine 40 (23 novembre 2026) : CHEF en tête avec 19 334 points.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="THE RACE 2026 — Bilan 40e semaine">
   <meta property="og:description" content="Classement après la semaine 40 (23 novembre 2026) : CHEF en tête avec 19 334 points.">
   <meta property="og:url" content="https://peozenou.github.io/race/2026/">
-  <meta property="og:image" content="https://peozenou.github.io/race/2026/preview.png?v=fed23d76429e">
+  <meta property="og:image" content="https://peozenou.github.io/race/2026/preview.png?v=8e85947099b9">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23c8d94a'/%3E%3Cpath d='M10 22c14 6 30 6 44 0M10 42c14-6 30-6 44 0' stroke='%23fff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
-  <link rel="stylesheet" href="assets/theme.css?v=fed23d76429e">
+  <link rel="stylesheet" href="assets/theme.css?v=8e85947099b9">
   <script src="assets/d3.min.js"></script>
-  <script src="assets/runtime.js?v=fed23d76429e"></script>
+  <script src="assets/runtime.js?v=8e85947099b9"></script>
 </head>
 <body>
 <main class="site">
@@ -197,6 +197,7 @@
     <button class="tr-tab" role="tab" id="tab-teams" data-tab="teams" aria-selected="true">Équipes</button>
     <button class="tr-tab" role="tab" id="tab-players" data-tab="players" aria-selected="false">Joueurs</button>
     <button class="tr-tab" role="tab" id="tab-history" data-tab="history" aria-selected="false">Historique</button>
+    <button class="tr-tab" role="tab" id="tab-mercato" data-tab="mercato" aria-selected="false">Mercato</button>
     <button class="tr-tab" role="tab" id="tab-notes" data-tab="notes" aria-selected="false">Barème et sources</button>
   </nav>
 
@@ -466,6 +467,60 @@
         </table>
       </div>
       <p class="tr-note" id="hist-dep-src"></p>
+    </div>
+  </section>
+
+  <section class="tr-page" id="mercato" role="tabpanel" aria-labelledby="tab-mercato" hidden>
+    <div class="tr-card tr-prose" id="mercato-summary">
+      <h2>Mercato 2026–27</h2>
+      <p class="tr-take" id="mercato-take"></p>
+      <h3>Les règles</h3>
+      <ul id="mercato-rules"></ul>
+      <p class="tr-note" id="mercato-order-note"></p>
+    </div>
+    <div class="tr-card" id="mercato-picks-card">
+      <h2>Le draft, choix par choix</h2>
+      <p class="tr-note">Âge, rang ATP et points Race 2026 à la fin de la saison (Tennis Explorer, 23 novembre 2026).</p>
+      <div class="tr-scroll">
+        <table class="tr-table" id="mercato-picks">
+          <thead><tr>
+            <th><span class="tr-th">Choix</span></th>
+            <th class="tr-sec"><span class="tr-th">Tour</span></th>
+            <th class="tr-l"><span class="tr-th">Équipe</span></th>
+            <th class="tr-l"><span class="tr-th">Joueur</span></th>
+            <th><span class="tr-th">Âge</span></th>
+            <th><span class="tr-th">Rang ATP</span></th>
+            <th><span class="tr-th">Points Race 2026</span></th>
+            <th class="tr-l tr-sec"><span class="tr-th">Venu de</span></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="tr-card" id="mercato-moves-card">
+      <h2>Départs et arrivées</h2>
+      <p class="tr-note">Équipes dans l'ordre du draft ; rang final de THE RACE 2026 après la correction du 30 novembre.</p>
+      <div class="tr-scroll">
+        <table class="tr-table" id="mercato-moves">
+          <thead><tr>
+            <th class="tr-l"><span class="tr-th">Équipe</span></th>
+            <th><span class="tr-th">Rang 2026</span></th>
+            <th class="tr-l"><span class="tr-th">Joueurs lâchés</span></th>
+            <th class="tr-l"><span class="tr-th">Recrues</span></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="tr-card" id="mercato-rosters-card">
+      <h2>Les effectifs 2027</h2>
+      <p class="tr-note">Quatre équipes de six joueurs ; les recrues du mercato sont en gras.</p>
+      <div class="tr-hgrid" id="mercato-rosters"></div>
+    </div>
+    <div class="tr-card tr-prose" id="mercato-pool-card">
+      <h2>Restés sans équipe</h2>
+      <p class="tr-note">Joueurs libérés au mercato et que personne n'a repris.</p>
+      <ul id="mercato-pool"></ul>
     </div>
   </section>
 
@@ -1823,7 +1878,7 @@ dash.calc('hist_departures', {
 (() => {
   const TR = window.TR;
   const $ = (id) => document.getElementById(id);
-  const PAGES = ['teams', 'players', 'history', 'notes'];
+  const PAGES = ['teams', 'players', 'history', 'mercato', 'notes'];
   let active = 'teams';
   const sort = { key: 'race', dir: -1 };
   let query = '';
@@ -2187,7 +2242,7 @@ dash.calc('hist_departures', {
     2023: ["Corrigé : CHAN avait été oublié dans la mise à jour de la semaine 28 (semaines 28 à 32).", "Les points des joueurs s'arrêtent à la semaine 37 ; 11 petits écarts de calendrier avec HEBDO subsistent."],
     2024: ["Corrigé : deux cellules HEBDO de CHEF (semaines 2 et 24) ; rangs des adversaires ajoutés à partir des classements ATP hebdomadaires.", "Non résolu : en fin de saison, 240 points de duel pour CHEF dans HEBDO contre 230 d'après les matchs ; HEBDO conservé."],
     2025: ["Corrigé : l'onglet de la semaine 35 contenait la Race 2024 ; semaine reconstruite à partir de la semaine 34 et des points du Masters.", "Corrigé : duels recalculés match par match (la colonne HEBDO avait décroché), et semaine 12 de JULES.", "Non résolu : l'onglet Tennis Abstract de Kouame est vide, il n'a donc pas de matchs."],
-    2026: ["Édition en cours : données de la dernière mise à jour publiée."],
+    2026: ["Édition terminée : classement final après la semaine 40 (23 novembre 2026).", "Corrigé le 30 novembre 2026 : chez CHAN, Prizmic a remplacé Paul le 8 juin, après Roland-Garros. Paul garde les 1 505 points Race acquis à cette date et Prizmic compte ce qu'il a gagné ensuite (+195) ; les duels suivent l'appartenance à la date du match. Totaux finaux : CHAN −1 245, DOC −5, PAT −10 ; DOC passe 2e et CHAN 3e."],
   };
 
   const drawHistory = (order) => {
@@ -2387,6 +2442,70 @@ dash.calc('hist_departures', {
     $('hist-dep-src').textContent = `Rang ATP de fin d'année : Jeff Sackmann (2019 à 2023) et Tennis Explorer (2024, 2025). Rang actuel : Tennis Explorer au ${cur ? TR.dateY(cur.ranking_date) : '—'}. Les classements Tennis Explorer s'arrêtent au top 500. Points pleins sur la courbe : saisons dans une équipe ; points creux : sans équipe.`;
   };
 
+
+  // Mercato 2026–27 (draft of 28–29 November 2026, as reported by Patrick). Static summary: no data file involved.
+  const MERCATO = {
+    teams: [ // draft order: reverse of the final standings published when the draft took place
+      { team: 'JULES', rank: 5, dropped: ['Humbert', 'Dimitrov'], keep: ['Djokovic', 'Musetti', 'Tiafoe', 'Bublik'] },
+      { team: 'PAT', rank: 4, dropped: ['Ruud', 'Blanch'], keep: ['Shelton', 'De Minaur', 'Tien', 'Blockx'] },
+      { team: 'DOC', rank: 2, dropped: ['Budkov Kjaer'], keep: ['Zverev', 'Cobolli', 'Fritz', 'Kouame', 'Bernet'] },
+      { team: 'CHAN', rank: 3, dropped: ['Prizmic'], keep: ['Alcaraz', 'Medvedev', 'Mensik', 'Michelsen', 'Rune'] },
+    ],
+    picks: [
+      { n: 1, round: 1, team: 'JULES', player: 'Sinner', age: 25, rank: 2, race: 7950, from: 'libre (sorti de CHEF le 12 octobre)' },
+      { n: 2, round: 1, team: 'PAT', player: 'Jodar', age: 20, rank: 10, race: 3234, from: 'CHEF' },
+      { n: 3, round: 1, team: 'DOC', player: 'Fonseca', age: 20, rank: 46, race: 1200, from: 'CHEF' },
+      { n: 4, round: 1, team: 'CHAN', player: 'Fils', age: 22, rank: 6, race: 3825, from: 'CHEF' },
+      { n: 5, round: 2, team: 'JULES', player: 'Rublev', age: 29, rank: 23, race: 2085, from: 'CHEF' },
+      { n: 6, round: 2, team: 'PAT', player: 'Gea', age: 21, rank: 48, race: 1146, from: 'sans équipe' },
+    ],
+    chef: ['Lehecka', 'Draper', 'Jodar', 'Fonseca', 'Fils', 'Rublev'],
+    pool: [
+      ['Lehecka', 'libéré par CHEF (rang ATP 14)'], ['Draper', 'libéré par CHEF, blessé une grande partie de 2026'],
+      ['Ruud', 'lâché par PAT'], ['Blanch', 'lâché par PAT'], ['Humbert', 'lâché par JULES'], ['Dimitrov', 'lâché par JULES'],
+      ['Prizmic', 'lâché par CHAN'], ['Budkov Kjaer', 'lâché par DOC'],
+    ],
+  };
+
+  const drawMercato = (order) => {
+    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Les quatre autres équipes ont lâché six joueurs et en ont repêché six, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner, PAT a pris Jodar puis Gea, DOC Fonseca et CHAN Fils.";
+    $('mercato-rules').replaceChildren(...[
+      "Chaque équipe annonce d'abord les joueurs qu'elle lâche ; elle a ensuite autant de choix que de joueurs lâchés.",
+      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix.",
+      "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
+      "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
+    ].map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
+    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. La correction du 30 novembre (Prizmic à la place de Paul chez CHAN depuis le 8 juin) inverse ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
+    const tag = (team) => TR.teamTag(team, order);
+    const cell = (node, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; if (typeof node === 'string') td.textContent = node; else td.append(node); return td; };
+    $('mercato-picks').querySelector('tbody').replaceChildren(...MERCATO.picks.map((p) => {
+      const tr = document.createElement('tr');
+      tr.append(cell(String(p.n)), cell(String(p.round), 'tr-sec'), cell(tag(p.team), 'tr-l'), cell(p.player, 'tr-l'), cell(String(p.age)), cell(String(p.rank)), cell(TR.fmt(p.race)), cell(p.from, 'tr-l tr-sec'));
+      return tr;
+    }));
+    const recruits = (team) => MERCATO.picks.filter((p) => p.team === team).map((p) => p.player);
+    const rows = [...MERCATO.teams.map((t) => ({ team: t.team, rank: `${t.rank}e`, out: t.dropped.join(', '), in: recruits(t.team).join(', ') })),
+      { team: 'CHEF', rank: '1er', out: `se retire et libère ${MERCATO.chef.join(', ')}`, in: '—' }];
+    $('mercato-moves').querySelector('tbody').replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      const out = cell(r.out, 'tr-l'); out.style.whiteSpace = 'normal';
+      tr.append(cell(tag(r.team), 'tr-l'), cell(r.rank), out, cell(r.in, 'tr-l'));
+      return tr;
+    }));
+    $('mercato-rosters').replaceChildren(...MERCATO.teams.map((t) => {
+      const box = document.createElement('div'); box.className = 'tr-card'; box.style.borderTop = `4px solid ${TR.color(t.team, order)}`;
+      const h = document.createElement('b'); h.append(tag(t.team));
+      const ul = document.createElement('ul'); ul.style.margin = '6px 0 0'; ul.style.paddingLeft = '1.1rem'; ul.style.lineHeight = '1.5';
+      [...t.keep.map((n) => [n, false]), ...recruits(t.team).map((n) => [n, true])].forEach(([n, isNew]) => {
+        const li = document.createElement('li');
+        if (isNew) { const b = document.createElement('b'); b.textContent = n; li.append(b, TR.text(' (recrue)')); } else li.textContent = n;
+        ul.append(li);
+      });
+      box.append(h, ul); return box;
+    }));
+    $('mercato-pool').replaceChildren(...MERCATO.pool.map(([n, why]) => { const li = document.createElement('li'); li.append(TR.text(`${n} : ${why}.`)); return li; }));
+  };
+
   const drawDataNotes = () => {
     $('data-notes').replaceChildren(...Object.keys(HIST_NOTES).map(Number).sort((a, b) => a - b).map((y) => {
       const row = document.createElement('div'); row.className = 'tr-notes-y';
@@ -2403,6 +2522,7 @@ dash.calc('hist_departures', {
     if (active === 'teams') drawTeams(order);
     if (active === 'players') drawPlayers(order);
     if (active === 'history') drawHistory(order);
+    if (active === 'mercato') drawMercato(order);
     if (active === 'notes') { drawNotes(); drawDataNotes(); }
   }
 

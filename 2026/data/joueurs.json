@@ -2151,103 +2151,103 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 18,
-"race": 1835
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 19,
-"race": 1845
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 20,
-"race": 1845
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 21,
-"race": 1935
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 22,
-"race": 1935
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 23,
-"race": 1935
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 24,
-"race": 1945
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 25,
-"race": 1945
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 26,
-"race": 2035
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 27,
-"race": 2185
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 28,
-"race": 2235
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 29,
-"race": 2235
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 30,
-"race": 2385
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 31,
-"race": 2385
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 32,
-"race": 2385
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 33,
-"race": 2385
+"race": 1505
 },
 {
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 34,
-"race": 2385
+"race": 1505
 },
 {
 "team": "PAT",
@@ -6225,7 +6225,7 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 35,
-"race": 2585
+"race": 1505
 },
 {
 "team": "CHAN",
@@ -6411,7 +6411,7 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 36,
-"race": 2675
+"race": 1505
 },
 {
 "team": "CHAN",
@@ -6729,7 +6729,7 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 37,
-"race": 2735
+"race": 1505
 },
 {
 "team": "CHAN",
@@ -6921,7 +6921,7 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 38,
-"race": 2925
+"race": 1505
 },
 {
 "team": "CHAN",
@@ -7113,7 +7113,7 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 39,
-"race": 2925
+"race": 1505
 },
 {
 "team": "CHAN",
@@ -7305,7 +7305,157 @@
 "team": "CHAN",
 "player": "Paul Tommy",
 "week": 40,
-"race": 2925
+"race": 1505
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 16,
+"race": 0
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 17,
+"race": 0
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 18,
+"race": 0
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 19,
+"race": 10
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 20,
+"race": 10
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 21,
+"race": 50
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 22,
+"race": 75
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 23,
+"race": 75
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 24,
+"race": 75
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 25,
+"race": 75
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 26,
+"race": 85
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 27,
+"race": 85
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 28,
+"race": 135
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 29,
+"race": 135
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 30,
+"race": 135
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 31,
+"race": 135
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 32,
+"race": 170
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 33,
+"race": 170
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 34,
+"race": 170
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 35,
+"race": 170
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 36,
+"race": 170
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 37,
+"race": 195
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 38,
+"race": 195
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 39,
+"race": 195
+},
+{
+"team": "CHAN",
+"player": "Prizmic Dino",
+"week": 40,
+"race": 195
 },
 {
 "team": "CHAN",
