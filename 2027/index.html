@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="data-version" content="4998e1851ccf">
+  <meta name="data-version" content="077a19322f6b">
   <title>THE RACE 2027 — Équipes et mercato</title>
   <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.">
   <meta property="og:type" content="website">
@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
-  <link rel="stylesheet" href="assets/theme.css?v=4998e1851ccf">
+  <link rel="stylesheet" href="assets/theme.css?v=077a19322f6b">
   <script src="assets/d3.min.js"></script>
-  <script src="assets/runtime.js?v=4998e1851ccf"></script>
+  <script src="assets/runtime.js?v=077a19322f6b"></script>
 </head>
 <body>
 <main class="site">
@@ -397,10 +397,8 @@
   };
   const roster = (D, team) => D.players.filter((p) => p.team === team).sort((a, b) => b.race_2026 - a.race_2026);
 
-  const drawHeader = (D) => {
-    const s = D.teams.map((t) => ({ team: t.team, race: sum(roster(D, t.team), 'race_2026'), elo: avg(roster(D, t.team), 'elo') })).sort((a, b) => b.race - a.race);
-    const young = D.teams.map((t) => ({ team: t.team, age: avg(roster(D, t.team), 'age') })).sort((a, b) => a.age - b.age)[0];
-    $('takeaway').textContent = `Avant-saison : quatre équipes de six joueurs après le mercato de novembre. Sur le papier, ${s[0].team} aligne l'effectif qui a gagné le plus de points en 2026 (${fmt(s[0].race)} points Race, portés par ${roster(D, s[0].team).slice(0, 2).map((p) => p.short).join(' et ')}), devant ${s[1].team} (${fmt(s[1].race)}) ; ${young.team} est l'équipe la plus jeune (${nf1.format(young.age)} ans de moyenne). Le classement 2027 démarrera à la première mise à jour de la saison.`;
+  const drawHeader = () => {
+    $('takeaway').textContent = 'Pre-saison';
   };
 
   const drawCards = (D) => {
@@ -593,7 +591,7 @@
     const D = get();
     if (!D) return;
     if (D.error) { $('takeaway').textContent = "Les données n'ont pas pu être chargées."; return; }
-    drawHeader(D);
+    drawHeader();
     if (active === 'teams') { drawCards(D); drawRace(D); drawElo(D); drawAge(D); drawTable(D); }
     if (active === 'mercato') drawMercato(D);
   }

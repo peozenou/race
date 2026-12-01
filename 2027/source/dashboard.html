@@ -373,10 +373,8 @@
   };
   const roster = (D, team) => D.players.filter((p) => p.team === team).sort((a, b) => b.race_2026 - a.race_2026);
 
-  const drawHeader = (D) => {
-    const s = D.teams.map((t) => ({ team: t.team, race: sum(roster(D, t.team), 'race_2026'), elo: avg(roster(D, t.team), 'elo') })).sort((a, b) => b.race - a.race);
-    const young = D.teams.map((t) => ({ team: t.team, age: avg(roster(D, t.team), 'age') })).sort((a, b) => a.age - b.age)[0];
-    $('takeaway').textContent = `Avant-saison : quatre équipes de six joueurs après le mercato de novembre. Sur le papier, ${s[0].team} aligne l'effectif qui a gagné le plus de points en 2026 (${fmt(s[0].race)} points Race, portés par ${roster(D, s[0].team).slice(0, 2).map((p) => p.short).join(' et ')}), devant ${s[1].team} (${fmt(s[1].race)}) ; ${young.team} est l'équipe la plus jeune (${nf1.format(young.age)} ans de moyenne). Le classement 2027 démarrera à la première mise à jour de la saison.`;
+  const drawHeader = () => {
+    $('takeaway').textContent = 'Pre-saison';
   };
 
   const drawCards = (D) => {
@@ -569,7 +567,7 @@
     const D = get();
     if (!D) return;
     if (D.error) { $('takeaway').textContent = "Les données n'ont pas pu être chargées."; return; }
-    drawHeader(D);
+    drawHeader();
     if (active === 'teams') { drawCards(D); drawRace(D); drawElo(D); drawAge(D); drawTable(D); }
     if (active === 'mercato') drawMercato(D);
   }
