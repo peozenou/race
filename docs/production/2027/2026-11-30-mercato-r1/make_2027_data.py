@@ -2,12 +2,12 @@
 """Build 2027/data/*.json (teams, players, draft) for the THE RACE 2027 pre-season dashboard.
 
 Inputs (frozen in ./inputs):
-  players_2026_w40r3.json      approved 2026 player dataset (release w40 r3, TE rankings 23 Nov 2026)
+  players_2026_w40r4.json      approved 2026 player dataset (release w40 r4, TE rankings 23 Nov 2026)
   te_20261123.json             Tennis Explorer ATP and Race top-100 pages, 23 Nov 2026 (rank, points)
   ta_elo_20261123_parsed.csv   Tennis Abstract Elo report dated 23 Nov 2026
   ta_yelo_20261123_parsed.csv  Tennis Abstract yElo report dated 23 Nov 2026
   age_country_20261123.csv     age (from date of birth) and country code, 23 Nov 2026
-Mercato facts: draft of 28-29 November 2026 as reported by Patrick.
+Mercato facts: draft of 28-29 November 2026 as reported by Patrick; corrected 30 Nov 2026 (JULES dropped Paul, DOC kept Landaluce).
 """
 import json, pathlib, re, unicodedata
 import pandas as pd
@@ -25,31 +25,31 @@ P = {
  "Ben Shelton": "Shelton Ben", "Alex De Minaur": "De Minaur Alex", "Learner Tien": "Tien Learner",
  "Alexander Blockx": "Blockx Alexander", "Rafael Jodar": "Jodar Rafael", "Arthur Gea": "Gea Arthur",
  "Novak Djokovic": "Djokovic Novak", "Lorenzo Musetti": "Musetti Lorenzo", "Frances Tiafoe": "Tiafoe Frances",
- "Alexander Bublik": "Bublik Alexander", "Jannik Sinner": "Sinner Jannik", "Andrey Rublev": "Rublev Andrey",
+ "Alexander Bublik": "Bublik Alexander", "Tommy Paul": "Paul Tommy", "Martin Landaluce": "Landaluce Martin", "Jannik Sinner": "Sinner Jannik", "Andrey Rublev": "Rublev Andrey",
  "Alexander Zverev": "Zverev Alexander", "Flavio Cobolli": "Cobolli Flavio", "Taylor Fritz": "Fritz Taylor",
- "Moise Kouame": "Kouame Moise", "Henry Bernet": "Bernet Henry", "Joao Fonseca": "Fonseca Joao",
+ "Moise Kouame": "Kouame Moise", "Joao Fonseca": "Fonseca Joao",
  "Carlos Alcaraz": "Alcaraz Carlos", "Daniil Medvedev": "Medvedev Daniil", "Jakub Mensik": "Mensik Jakub",
  "Alex Michelsen": "Michelsen Alex", "Holger Rune": "Rune Holger", "Arthur Fils": "Fils Arthur",
  "Jiri Lehecka": "Lehecka Jiri", "Jack Draper": "Draper Jack", "Casper Ruud": "Ruud Casper",
- "Darwin Blanch": "Blanch Darwin", "Ugo Humbert": "Humbert Ugo", "Grigor Dimitrov": "Dimitrov Grigor",
+ "Darwin Blanch": "Blanch Darwin", "Grigor Dimitrov": "Dimitrov Grigor",
  "Dino Prizmic": "Prizmic Dino", "Nicolai Budkov Kjaer": "Budkov Kjaer Nicolai",
 }
 SHORT = {"De Minaur Alex": "De Minaur", "Budkov Kjaer Nicolai": "Budkov Kjaer"}
 
 TEAMS = [  # 2026 final standing after the 30 Nov correction; draft order = standings published at the draft
- {"team": "DOC", "color": "#f6b26b", "rank_2026": 2, "total_2026": 18151, "draft_slot": 3},
- {"team": "CHAN", "color": "#6fa8dc", "rank_2026": 3, "total_2026": 17765, "draft_slot": 4},
- {"team": "PAT", "color": "#8e7cc3", "rank_2026": 4, "total_2026": 14613, "draft_slot": 2},
- {"team": "JULES", "color": "#999999", "rank_2026": 5, "total_2026": 11912, "draft_slot": 1},
+ {"team": "DOC", "color": "#f6b26b", "rank_2026": 2, "total_2026": 18239, "draft_slot": 3},
+ {"team": "CHAN", "color": "#6fa8dc", "rank_2026": 3, "total_2026": 17780, "draft_slot": 4},
+ {"team": "PAT", "color": "#8e7cc3", "rank_2026": 4, "total_2026": 14618, "draft_slot": 2},
+ {"team": "JULES", "color": "#999999", "rank_2026": 5, "total_2026": 12847, "draft_slot": 1},
 ]
 KEEP = {
  "PAT": ["Shelton Ben", "De Minaur Alex", "Tien Learner", "Blockx Alexander"],
  "JULES": ["Djokovic Novak", "Musetti Lorenzo", "Tiafoe Frances", "Bublik Alexander"],
- "DOC": ["Zverev Alexander", "Cobolli Flavio", "Fritz Taylor", "Kouame Moise", "Bernet Henry"],
+ "DOC": ["Zverev Alexander", "Cobolli Flavio", "Fritz Taylor", "Kouame Moise", "Landaluce Martin"],
  "CHAN": ["Alcaraz Carlos", "Medvedev Daniil", "Mensik Jakub", "Michelsen Alex", "Rune Holger"],
 }
 DROPS = {
- "JULES": ["Humbert Ugo", "Dimitrov Grigor"], "PAT": ["Ruud Casper", "Blanch Darwin"],
+ "JULES": ["Paul Tommy", "Dimitrov Grigor"], "PAT": ["Ruud Casper", "Blanch Darwin"],
  "DOC": ["Budkov Kjaer Nicolai"], "CHAN": ["Prizmic Dino"],
 }
 CHEF_RELEASED = ["Lehecka Jiri", "Draper Jack", "Jodar Rafael", "Fonseca Joao", "Fils Arthur", "Rublev Andrey"]
@@ -62,10 +62,11 @@ PICKS = [  # n, round, team, player, came from
  (6, 2, "PAT", "Gea Arthur", "sans équipe en 2026"),
 ]
 TEAM_2026 = {}  # TE name -> 2026 league team at season end (or note)
-p26 = {r["player"]: r for r in json.load(open(IN / "players_2026_w40r3.json", encoding="utf-8"))}
+p26 = {r["player"]: r for r in json.load(open(IN / "players_2026_w40r4.json", encoding="utf-8"))}
 for n, r in p26.items():
     TEAM_2026[n] = r["team"]
 TEAM_2026["Sinner Jannik"] = "CHEF (jusqu'au 12 oct.)"
+TEAM_2026["Paul Tommy"] = "JULES (CHAN jusqu'au 8 juin)"
 
 te = json.load(open(IN / "te_20261123.json", encoding="utf-8"))
 elo = pd.read_csv(IN / "ta_elo_20261123_parsed.csv"); elo["k"] = elo.Player.map(nk)
