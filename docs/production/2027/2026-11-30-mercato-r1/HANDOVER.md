@@ -26,3 +26,7 @@ Requested by Patrick on 30 November 2026: a summary dashboard of the 2027 teams,
 ## Revision (30 Nov 2026, later)
 
 Patrick: on 9 June 2026 JULES replaced Humbert with Tommy Paul and DOC replaced Bernet with Martin Landaluce. JULES therefore dropped Paul (not Humbert) in November, and DOC's 2027 roster has Landaluce (not Bernet). Humbert and Bernet were released in June and are not part of the mercato pool. Data regenerated from the 2026 w40 r4 players dataset; 2026 final totals: CHEF 19,334 · DOC 18,239 · CHAN 17,780 · PAT 14,618 · JULES 12,847.
+
+## Revision (1 Dec 2026)
+
+Patrick: in the November draft JULES released Bublik, not Tommy Paul. JULES 2027: Djokovic, Musetti, Tiafoe, Paul, Sinner, Rublev; Bublik joins the free pool. The 2026 dashboard's Mercato tab was aligned.

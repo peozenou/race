@@ -7,7 +7,7 @@ Inputs (frozen in ./inputs):
   ta_elo_20261123_parsed.csv   Tennis Abstract Elo report dated 23 Nov 2026
   ta_yelo_20261123_parsed.csv  Tennis Abstract yElo report dated 23 Nov 2026
   age_country_20261123.csv     age (from date of birth) and country code, 23 Nov 2026
-Mercato facts: draft of 28-29 November 2026 as reported by Patrick; corrected 30 Nov 2026 (JULES dropped Paul, DOC kept Landaluce).
+Mercato facts: draft of 28-29 November 2026 as reported by Patrick; corrected 30 Nov 2026 (DOC kept Landaluce) and 1 Dec 2026 (JULES dropped Bublik, not Paul).
 """
 import json, pathlib, re, unicodedata
 import pandas as pd
@@ -44,12 +44,12 @@ TEAMS = [  # 2026 final standing after the 30 Nov correction; draft order = stan
 ]
 KEEP = {
  "PAT": ["Shelton Ben", "De Minaur Alex", "Tien Learner", "Blockx Alexander"],
- "JULES": ["Djokovic Novak", "Musetti Lorenzo", "Tiafoe Frances", "Bublik Alexander"],
+ "JULES": ["Djokovic Novak", "Musetti Lorenzo", "Tiafoe Frances", "Paul Tommy"],
  "DOC": ["Zverev Alexander", "Cobolli Flavio", "Fritz Taylor", "Kouame Moise", "Landaluce Martin"],
  "CHAN": ["Alcaraz Carlos", "Medvedev Daniil", "Mensik Jakub", "Michelsen Alex", "Rune Holger"],
 }
 DROPS = {
- "JULES": ["Paul Tommy", "Dimitrov Grigor"], "PAT": ["Ruud Casper", "Blanch Darwin"],
+ "JULES": ["Bublik Alexander", "Dimitrov Grigor"], "PAT": ["Ruud Casper", "Blanch Darwin"],
  "DOC": ["Budkov Kjaer Nicolai"], "CHAN": ["Prizmic Dino"],
 }
 CHEF_RELEASED = ["Lehecka Jiri", "Draper Jack", "Jodar Rafael", "Fonseca Joao", "Fils Arthur", "Rublev Andrey"]
