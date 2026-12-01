@@ -1,0 +1,146 @@
+[
+{
+"kind": "lâché",
+"team": "JULES",
+"player": "Humbert Ugo",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
+"team": "JULES",
+"player": "Dimitrov Grigor",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
+"team": "PAT",
+"player": "Ruud Casper",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
+"team": "PAT",
+"player": "Blanch Darwin",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
+"team": "DOC",
+"player": "Budkov Kjaer Nicolai",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
+"team": "CHAN",
+"player": "Prizmic Dino",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Lehecka Jiri",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Draper Jack",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Jodar Rafael",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Fonseca Joao",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Fils Arthur",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "libéré",
+"team": "CHEF",
+"player": "Rublev Andrey",
+"n": null,
+"round": null,
+"note": "CHEF se retire de la ligue"
+},
+{
+"kind": "choix",
+"team": "JULES",
+"player": "Sinner Jannik",
+"n": 1,
+"round": 1,
+"note": "libre depuis son départ de CHEF le 12 octobre"
+},
+{
+"kind": "choix",
+"team": "PAT",
+"player": "Jodar Rafael",
+"n": 2,
+"round": 1,
+"note": "libéré par CHEF"
+},
+{
+"kind": "choix",
+"team": "DOC",
+"player": "Fonseca Joao",
+"n": 3,
+"round": 1,
+"note": "libéré par CHEF"
+},
+{
+"kind": "choix",
+"team": "CHAN",
+"player": "Fils Arthur",
+"n": 4,
+"round": 1,
+"note": "libéré par CHEF"
+},
+{
+"kind": "choix",
+"team": "JULES",
+"player": "Rublev Andrey",
+"n": 5,
+"round": 2,
+"note": "libéré par CHEF"
+},
+{
+"kind": "choix",
+"team": "PAT",
+"player": "Gea Arthur",
+"n": 6,
+"round": 2,
+"note": "sans équipe en 2026"
+}
+]

@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="data-version" content="4998e1851ccf">
+  <title>THE RACE 2027 — Équipes et mercato</title>
+  <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="THE RACE 2027 — Équipes et mercato">
+  <meta property="og:description" content="Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.">
+  <meta property="og:url" content="https://peozenou.github.io/race/2027/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23c8d94a'/%3E%3Cpath d='M10 22c14 6 30 6 44 0M10 42c14-6 30-6 44 0' stroke='%23fff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
+  <link rel="stylesheet" href="assets/theme.css?v=4998e1851ccf">
+  <script src="assets/d3.min.js"></script>
+  <script src="assets/runtime.js?v=4998e1851ccf"></script>
+</head>
+<body>
+<main class="site">
+<div id="dash-root">
+<style>
+.tr{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-variant-numeric:tabular-nums}
+.tr h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.2}
+.tr h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.tr h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-md) 0 var(--cds-gap-xs)}
+.tr .tr-take{margin:var(--cds-gap-xs) 0 0;max-width:62rem;line-height:1.5}
+.tr .tr-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 var(--cds-gap-md);line-height:1.45}
+.tr .tr-head-note{margin-bottom:0}
+.tr .tr-final{margin:var(--cds-gap-xs) 0 0;max-width:62rem;line-height:1.5;font-weight:600}
+.tr .tr-head-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.tr .tr-head-note a:hover{color:var(--color-fg)}
+.tr .tr-tabs{display:flex;gap:var(--cds-gap-xs);border-bottom:1px solid var(--color-border-line);flex-wrap:wrap}
+.tr .tr-tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:var(--cds-pad-sm) var(--cds-pad-md);font:inherit;color:var(--color-fg-muted);cursor:pointer}
+.tr .tr-tab[aria-selected="true"]{color:var(--color-fg);border-bottom-color:var(--color-fg)}
+.tr .tr-page{display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.tr .tr-page[hidden]{display:none}
+.tr .tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:var(--cds-gap-md)}
+.tr .tr-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.tr .tr-standings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:var(--cds-gap-md);min-height:9rem}
+.tr .tr-team{border-top-width:4px;display:flex;flex-direction:column;gap:var(--cds-gap-xs)}
+.tr .tr-team-top{display:flex;justify-content:space-between;align-items:baseline;gap:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tr .tr-team-name{font-weight:var(--cds-font-weight-medium);color:var(--color-fg);font-size:var(--cds-font-size-body)}
+.tr .tr-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.1}
+.tr .tr-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tr .tr-up{color:var(--color-ok)}
+.tr .tr-down{color:var(--color-bad)}
+.tr .tr-pos{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tr .tr-muted{color:var(--color-fg-muted);font-style:italic}
+.tr .tr-mark{color:var(--color-fg-muted);margin-left:1px;cursor:help}
+.tr .tr-chart{position:relative;min-height:260px}
+.tr .tr-chart-auto{min-height:120px}
+.tr .tr-heat-v{font-size:var(--cds-font-size-caption);pointer-events:none}
+.tr .tr-chart svg,.tr .tr-mult svg{display:block}
+.tr .tr-tick{fill:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.tr .tr-axis .domain{stroke:var(--cds-chart-axis)}
+.tr .tr-axis .tick line{stroke:var(--cds-chart-axis)}
+.tr .tr-axis text{fill:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.tr .tr-grid-line{stroke:var(--cds-chart-grid);stroke-width:1}
+.tr .tr-endlabel{font-size:var(--cds-font-size-caption);fill:var(--color-fg)}
+.tr .tr-band-label{font-size:var(--cds-font-size-caption);fill:var(--color-fg-muted)}
+.tr .tr-seglabel{font-size:var(--cds-font-size-caption);fill:#1f1f1f;pointer-events:none}
+.tr .tr-legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm)}
+.tr .tr-legend span{display:inline-flex;align-items:center;gap:6px}
+.tr .tr-lg{display:inline-block;width:14px;height:10px;border-radius:2px;border:1px solid var(--color-border-line)}
+.tr .tr-lg-slam{background:color-mix(in srgb, var(--color-fg) 14%, transparent)}
+.tr .tr-lg-m1000{background:color-mix(in srgb, var(--color-fg) 6%, transparent)}
+.tr .tr-lg-last{width:14px;height:0;border:0;border-top:1px dashed var(--cds-chart-reference);border-radius:0}
+.tr .tr-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);white-space:nowrap;z-index:3;display:none}
+.tr .tr-tip-h{color:var(--cds-text-secondary);margin-bottom:2px}
+.tr .tr-tip-r{display:flex;align-items:center;gap:6px}
+.tr .tr-tip-r .tr-tip-v{margin-left:auto;padding-left:var(--cds-gap-sm)}
+.tr .tr-tip-e{color:var(--cds-text-secondary);margin-top:2px}
+.tr .tr-sw{width:8px;height:8px;border-radius:2px;display:inline-block;flex:none}
+.tr .tr-legend .tr-lg-slot{display:flex;flex-wrap:wrap;align-items:center;gap:4px var(--cds-gap-md)}
+.tr .tr-multiples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:var(--cds-gap-md);position:relative;min-height:7rem}
+.tr .tr-mult-label{font-size:var(--cds-font-size-caption);display:flex;justify-content:space-between;gap:var(--cds-gap-sm);margin-bottom:4px}
+.tr .tr-mult-label b{font-weight:var(--cds-font-weight-medium)}
+.tr .tr-matrix-box{overflow-x:auto;min-height:10rem}
+.tr .tr-matrix{width:100%;border-collapse:separate;border-spacing:3px;font-size:var(--cds-font-size-caption)}
+.tr .tr-matrix th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);text-align:center;padding:2px 4px}
+.tr .tr-matrix th[scope=row]{text-align:left;color:var(--color-fg)}
+.tr .tr-matrix td{text-align:center;padding:var(--cds-pad-xs);border-radius:4px;min-width:2.4rem}
+.tr .tr-matrix td.tr-self{color:var(--color-fg-muted)}
+.tr .tr-matrix td.tr-total{text-align:right;white-space:nowrap}
+.tr .tr-filter{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs)}
+.tr .tr-chip{appearance:none;font:inherit;font-size:var(--cds-font-size-caption);border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);border-radius:999px;padding:var(--cds-pad-xs) var(--cds-pad-md);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tr .tr-chip[aria-pressed="true"]{border-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--cds-gap-md);flex-wrap:wrap}
+.tr .tr-search{font:inherit;font-size:var(--cds-font-size-caption);padding:var(--cds-pad-xs) var(--cds-pad-sm);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);min-width:min(100%,12rem)}
+.tr .tr-scroll{max-height:34rem;overflow:auto;container-type:inline-size}
+.tr .tr-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.tr .tr-table th{position:sticky;top:0;background:var(--color-panel);text-align:right;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);border-bottom:1px solid var(--color-border-line);padding:0;z-index:1;white-space:nowrap}
+.tr .tr-table th.tr-l{text-align:left}
+.tr .tr-table th button{appearance:none;background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:var(--cds-pad-xs) var(--cds-pad-sm);width:100%;text-align:inherit}
+.tr .tr-table th span.tr-th{display:block;padding:var(--cds-pad-xs) var(--cds-pad-sm)}
+.tr .tr-table td{padding:var(--cds-pad-xs) var(--cds-pad-sm);text-align:right;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.tr .tr-table td.tr-l{text-align:left}
+.tr .tr-click tbody tr{cursor:pointer}
+.tr .tr-click tbody tr:hover{background:var(--color-bg)}
+.tr .tr-table tbody tr[aria-selected="true"]{background:var(--color-bg);box-shadow:inset 3px 0 0 var(--color-fg)}
+.tr .tr-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+@container (max-width: 44rem){.tr .tr-sec{display:none}}
+.tr .tr-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:var(--cds-gap-md);margin:var(--cds-gap-md) 0}
+.tr .tr-kpi-v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);font-weight:400;line-height:1.1}
+.tr .tr-kpi-l{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tr .tr-bar-row{display:grid;grid-template-columns:5.5rem 1fr 4.5rem;align-items:center;gap:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);margin:6px 0}
+.tr .tr-bar-row .tr-r{text-align:right}
+.tr .tr-bar{height:10px;background:var(--cds-chart-grid);border-radius:999px;overflow:hidden}
+.tr .tr-bar>span{display:block;height:100%;border-radius:999px}
+.tr .tr-fail{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);min-height:inherit;height:100%}
+.tr .tr-fail::before{content:"";width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad)}
+.tr [data-dash-source-state=empty]{color:transparent}
+.tr [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
+.tr .tr-prose ul{margin:0 0 var(--cds-gap-sm);padding-left:1.2rem;line-height:1.5}
+.tr .tr-dl{display:grid;grid-template-columns:minmax(7rem,auto) 1fr;gap:var(--cds-gap-xs) var(--cds-gap-md);margin:0;font-size:var(--cds-font-size-caption)}
+.tr .tr-dl dt{color:var(--color-fg-muted)}
+.tr .tr-dl dd{margin:0}
+.tr .tr-empty-msg{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tr .tr-hgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,11.5rem),1fr));gap:var(--cds-gap-sm)}
+.tr .tr-ed{appearance:none;font:inherit;text-align:left;color:inherit;background:var(--color-panel);border:1px solid var(--color-border-line);border-top-width:4px;border-radius:var(--cds-radius);padding:var(--cds-pad-md);cursor:pointer;display:flex;flex-direction:column;gap:4px;min-width:0}
+.tr .tr-ed[aria-pressed="true"]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.tr .tr-ed-y{display:flex;justify-content:space-between;align-items:baseline;gap:var(--cds-gap-xs)}
+.tr .tr-ed-y b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);line-height:1.1}
+.tr .tr-ed ol{margin:2px 0 0;padding:0;list-style:none;font-size:var(--cds-font-size-caption)}
+.tr .tr-ed li{display:flex;justify-content:space-between;gap:var(--cds-gap-xs)}
+.tr .tr-tag{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);border:1px solid var(--color-border-line);border-radius:999px;padding:0 6px;white-space:nowrap}
+.tr .tr-roster{border-collapse:separate;border-spacing:2px;font-size:var(--cds-font-size-caption);min-width:52rem;width:100%;table-layout:fixed}
+.tr .tr-roster col.tr-rh{width:4.5rem}
+.tr .tr-roster th{font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);text-align:left;padding:2px 4px;white-space:nowrap}
+.tr .tr-roster th[scope=row]{color:var(--color-fg)}
+.tr .tr-roster td{vertical-align:top;padding:var(--cds-pad-xs) 6px;border-radius:4px;line-height:1.45;overflow-wrap:anywhere}
+.tr .tr-roster td.tr-none{color:var(--color-fg-muted);text-align:center;vertical-align:middle}
+.tr .tr-pl{display:block;border-radius:3px;padding:0 3px;margin:0 -3px 2px;cursor:default}
+.tr .tr-pl.tr-hl{background:var(--color-fg);color:var(--color-panel)}
+.tr .tr-pl.tr-hl .tr-ex,.tr .tr-pl.tr-hl .tr-mv{color:inherit}
+.tr .tr-ex{color:var(--color-fg-muted);font-size:0.68rem;margin-left:3px;white-space:nowrap}
+.tr .tr-mv{color:var(--color-fg-muted);margin-left:2px}
+.tr .tr-path{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px}
+.tr .tr-seg{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.tr .tr-gap{color:var(--color-fg-muted);font-style:italic;white-space:nowrap}
+.tr .tr-ed{position:relative}
+.tr .tr-ed-pie{display:flex;align-items:center;gap:var(--cds-gap-sm);margin-top:2px}
+.tr .tr-ed-pie svg{flex:none}
+.tr .tr-ed-pie .tr-ed-c{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.35}
+.tr .tr-ed-pie .tr-ed-c b{display:block;white-space:nowrap;color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-ed-best{font-size:var(--cds-font-size-caption);line-height:1.35;border-top:1px solid var(--color-border-line);padding-top:var(--cds-pad-xs);margin-top:2px}
+.tr .tr-ed-best span{color:var(--color-fg-muted)}
+.tr .tr-ed-best b{font-weight:var(--cds-font-weight-medium)}
+.tr .tr-pie-lbl{font-size:10px;fill:#1f1f1f;pointer-events:none;font-weight:500}
+.tr .tr-xf-box{position:relative}
+.tr .tr-xf-axis text{font-size:var(--cds-font-size-caption);fill:var(--color-fg-muted)}
+.tr .tr-xf-list{display:flex;flex-direction:column;gap:6px;margin-top:var(--cds-gap-xs)}
+.tr .tr-xf{display:grid;grid-template-columns:5.6rem 4.4rem minmax(0,1fr);align-items:center;gap:var(--cds-gap-xs);font-size:var(--cds-font-size-caption)}
+.tr .tr-xf-d{color:var(--color-fg-muted);white-space:nowrap}
+.tr .tr-xf-sw{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.tr .tr-xf-p{border-radius:9px;padding:1px 8px;max-width:100%;overflow-wrap:anywhere;border:1px solid transparent}
+.tr .tr-xf-a{color:var(--color-fg-muted)}
+.tr .tr-pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:0 7px;white-space:nowrap}
+.tr .tr-mv.tr-in{color:var(--color-ok);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-mv.tr-out{color:var(--color-bad);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-ex{border-radius:999px;padding:0 5px}
+.tr .tr-tcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12.5rem),1fr));gap:var(--cds-gap-sm);align-items:start}
+.tr .tr-tcol{border:1px solid var(--color-border-line);border-top-width:4px;border-radius:var(--cds-radius);overflow:hidden}
+.tr .tr-tcol-h{display:flex;justify-content:space-between;align-items:baseline;gap:var(--cds-gap-xs);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-tcol-h span.tr-tcol-n{font-weight:400;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.tr .tr-tcol ol{list-style:none;margin:0;padding:0}
+.tr .tr-ten{padding:4px var(--cds-pad-sm);border-top:1px solid var(--color-border-line);font-size:var(--cds-font-size-caption);line-height:1.4}
+.tr .tr-ten-n{display:flex;justify-content:space-between;gap:var(--cds-gap-xs)}
+.tr .tr-ten-n b{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
+.tr .tr-ten-n b.tr-ten-old{font-weight:400}
+.tr .tr-ten-y{color:var(--color-fg-muted);white-space:nowrap}
+.tr .tr-ten-d{color:var(--color-fg-muted)}
+.tr .tr-ten-x{margin-top:1px}
+.tr .tr-ten.tr-hl{background:var(--color-fg);color:var(--color-panel)}
+.tr .tr-ten.tr-hl .tr-ten-y,.tr .tr-ten.tr-hl .tr-ten-d,.tr .tr-ten.tr-hl .tr-mv{color:inherit}
+.tr .tr-notes-y{display:grid;grid-template-columns:3.5rem 1fr;gap:var(--cds-gap-sm);padding:var(--cds-pad-xs) 0;border-top:1px solid var(--color-border-line)}
+.tr .tr-notes-y b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-body)}
+.tr .tr-notes-y ul{margin:0}
+.tr .tr-roster27{list-style:none;margin:var(--cds-gap-xs) 0 0;padding:0;font-size:var(--cds-font-size-caption)}
+.tr .tr-roster27 li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 var(--cds-gap-xs);padding:3px 0;border-top:1px solid var(--color-border-line)}
+.tr .tr-roster27 li span.tr-r27{color:var(--color-fg-muted);white-space:nowrap}
+.tr .tr-new{font-size:0.66rem;border:1px solid currentColor;border-radius:999px;padding:0 5px;margin-left:5px;color:var(--color-ok);white-space:nowrap}
+.tr .tr-moves{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.45;margin-top:var(--cds-gap-xs)}
+.tr .tr-moves b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.tr .tr-kpi3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--cds-gap-xs);margin-top:var(--cds-gap-xs)}
+.tr .tr-kpi3 div{display:flex;flex-direction:column}
+.tr .tr-kpi3 b{font-family:var(--font-anthropic-serif);font-weight:400;font-size:1.05rem;line-height:1.2}
+.tr .tr-kpi3 span{font-size:0.68rem;color:var(--color-fg-muted);line-height:1.25}
+.tr .tr-segtxt{font-size:11px;fill:#1f1f1f;pointer-events:none}
+.tr .tr-lbl{font-size:11px;fill:var(--color-fg)}
+.tr .tr-lbl-m{font-size:11px;fill:var(--color-fg-muted);paint-order:stroke;stroke:var(--color-panel);stroke-width:3px;stroke-linejoin:round}
+.tr .tr-table th button[aria-sort="ascending"]::after{content:" ↑"}
+.tr .tr-table th button[aria-sort="descending"]::after{content:" ↓"}
+.tr .tr-pos-v{color:var(--color-ok)}
+.tr .tr-neg-v{color:var(--color-bad)}
+</style>
+
+<div class="tr" id="race-season" lang="fr">
+  <header id="overview">
+    <h1>THE RACE 2027</h1>
+    <p class="tr-take" id="takeaway"><span class="dash-skeleton">—</span></p>
+    <p class="tr-note tr-head-note">Sources : <a href="https://www.tennisabstract.com/" target="_blank" rel="noopener">Tennis Abstract</a> et <a href="https://www.tennisexplorer.com/" target="_blank" rel="noopener">Tennis Explorer</a>, classements et Elo au 23 novembre 2026 · <a href="../2026/">Saison 2026</a></p>
+  </header>
+
+  <nav class="tr-tabs" role="tablist" aria-label="Pages du tableau de bord">
+    <button class="tr-tab" role="tab" id="tab-teams" data-tab="teams" aria-selected="true">Équipes 2027</button>
+    <button class="tr-tab" role="tab" id="tab-mercato" data-tab="mercato" aria-selected="false">Mercato</button>
+    <button class="tr-tab" role="tab" id="tab-notes" data-tab="notes" aria-selected="false">Barème et sources</button>
+  </nav>
+
+  <section class="tr-page" id="teams" role="tabpanel" aria-labelledby="tab-teams">
+    <div class="tr-standings dash-skeleton" id="team-cards"></div>
+
+    <div class="tr-card" id="race-card">
+      <h2>Ce que pèsent les effectifs</h2>
+      <p class="tr-note">Points Race 2026 réellement gagnés par les six joueurs de chaque équipe 2027, quelle que soit leur équipe en 2026 (Tennis Explorer, 23 novembre 2026). C'est un repère de niveau, pas une prévision : en 2027, chaque équipe repart de zéro. Survolez un segment pour le détail.</p>
+      <div class="tr-chart tr-chart-auto dash-skeleton" id="race-chart"></div>
+    </div>
+
+    <div class="tr-grid">
+      <div class="tr-card" id="elo-card">
+        <h2>Niveau Elo des six joueurs</h2>
+        <p class="tr-note">Elo Tennis Abstract au 23 novembre 2026, toutes surfaces. Le trait vertical marque la moyenne de l'équipe.</p>
+        <div class="tr-multiples dash-skeleton" id="elo-chart"></div>
+      </div>
+      <div class="tr-card" id="age-card">
+        <h2>Âge et niveau</h2>
+        <p class="tr-note">Chaque point est un joueur : âge au 23 novembre 2026 et Elo. Les cercles vides sont les joueurs restés libres après le draft.</p>
+        <div class="tr-chart dash-skeleton" id="age-chart"></div>
+      </div>
+    </div>
+
+    <div class="tr-card" id="players-card">
+      <div class="tr-card-head">
+        <div>
+          <h2>Les 24 joueurs de la saison 2027</h2>
+          <p class="tr-note">Bilan 2026 tous niveaux confondus (forfaits exclus). Cliquez sur un en-tête pour trier.</p>
+        </div>
+        <div class="tr-filter" id="player-filter" role="group" aria-label="Filtrer par équipe"></div>
+      </div>
+      <div class="tr-scroll">
+        <table class="tr-table" id="player-table">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="tr-page" id="mercato" role="tabpanel" aria-labelledby="tab-mercato" hidden>
+    <div class="tr-card tr-prose">
+      <h2>Mercato 2026–27</h2>
+      <p class="tr-take" id="mercato-take"></p>
+      <h3>Les règles</h3>
+      <ul id="mercato-rules"></ul>
+      <p class="tr-note" id="mercato-order-note"></p>
+    </div>
+
+    <div class="tr-card" id="balance-card">
+      <h2>Bilan du mercato par équipe</h2>
+      <p class="tr-note">Effectif de fin de saison 2026 comparé à l'effectif 2027 : points Race 2026 et Elo moyen des six joueurs. Les points Race sont ceux gagnés sur le circuit en 2026, pas les points crédités dans la ligue.</p>
+      <div id="balance-bars" aria-label="Points Race 2026 gagnés au mercato"></div>
+      <div class="tr-scroll">
+        <table class="tr-table" id="balance-table">
+          <thead><tr>
+            <th class="tr-l"><span class="tr-th">Équipe</span></th>
+            <th class="tr-l"><span class="tr-th">Départs</span></th>
+            <th class="tr-l"><span class="tr-th">Arrivées</span></th>
+            <th class="tr-sec"><span class="tr-th">Race avant</span></th>
+            <th class="tr-sec"><span class="tr-th">Race après</span></th>
+            <th><span class="tr-th">Écart Race</span></th>
+            <th class="tr-sec"><span class="tr-th">Elo avant</span></th>
+            <th class="tr-sec"><span class="tr-th">Elo après</span></th>
+            <th><span class="tr-th">Écart Elo</span></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tr-card">
+      <h2>Le draft, choix par choix</h2>
+      <p class="tr-note">Ordre inverse du classement publié le jour du draft. Âge, rang ATP, points Race 2026 et Elo au 23 novembre 2026.</p>
+      <div class="tr-scroll">
+        <table class="tr-table" id="draft-table">
+          <thead><tr>
+            <th><span class="tr-th">Choix</span></th>
+            <th class="tr-sec"><span class="tr-th">Tour</span></th>
+            <th class="tr-l"><span class="tr-th">Équipe</span></th>
+            <th class="tr-l"><span class="tr-th">Joueur</span></th>
+            <th><span class="tr-th">Âge</span></th>
+            <th><span class="tr-th">Rang ATP</span></th>
+            <th><span class="tr-th">Race 2026</span></th>
+            <th><span class="tr-th">Elo (rang)</span></th>
+            <th class="tr-l tr-sec"><span class="tr-th">Venu de</span></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tr-card">
+      <h2>Libres après le draft</h2>
+      <p class="tr-note">Joueurs lâchés par leur équipe ou libérés par le retrait de CHEF, que personne n'a repêchés. Ils pourront être recrutés lors d'une prochaine fenêtre de transferts.</p>
+      <div class="tr-scroll">
+        <table class="tr-table" id="pool-table">
+          <thead><tr>
+            <th class="tr-l"><span class="tr-th">Joueur</span></th>
+            <th class="tr-l"><span class="tr-th">Lâché ou libéré par</span></th>
+            <th><span class="tr-th">Âge</span></th>
+            <th><span class="tr-th">Rang ATP</span></th>
+            <th><span class="tr-th">Race 2026</span></th>
+            <th><span class="tr-th">Elo (rang)</span></th>
+            <th class="tr-sec"><span class="tr-th">V–D 2026</span></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="tr-page" id="notes" role="tabpanel" aria-labelledby="tab-notes" hidden>
+    <div class="tr-card tr-prose">
+      <h2>Barème</h2>
+      <ul>
+        <li>Chaque équipe marque les points Race ATP gagnés par ses six joueurs pendant la saison, relevés chaque lundi sur Tennis Explorer.</li>
+        <li>Duels : chaque victoire d'un joueur sur un joueur d'une autre équipe rapporte 5 points, selon l'appartenance des deux joueurs à la date du match.</li>
+        <li>Transferts en cours de saison : le joueur sortant garde les points Race gagnés jusqu'à la date du transfert ; le joueur entrant n'apporte que les points gagnés au-delà de son total Race à son arrivée.</li>
+        <li>Quatre équipes de six joueurs en 2027 : CHEF, vainqueur de l'édition 2026, a quitté la ligue.</li>
+      </ul>
+      <h2>Sources et dates</h2>
+      <dl class="tr-dl">
+        <dt>Rang ATP</dt><dd>Tennis Explorer, classement du 23 novembre 2026.</dd>
+        <dt>Points Race 2026</dt><dd>Tennis Explorer, Race du 23 novembre 2026 (fin de saison), telle que retenue pour le bilan final de THE RACE 2026.</dd>
+        <dt>Bilan 2026 et titres</dt><dd>Matchs Tennis Abstract de la saison 2026, tous niveaux (qualifications, Challengers et Coupe Davis compris), forfaits exclus.</dd>
+        <dt>Elo et yElo</dt><dd>Rapports Elo et yElo de Tennis Abstract datés du 23 novembre 2026.</dd>
+        <dt>Mercato</dt><dd>Draft des 28 et 29 novembre 2026, tel que communiqué par Patrick.</dd>
+      </dl>
+      <p class="tr-note">Ce tableau de bord d'avant-saison sera complété par le classement et les duels dès la première mise à jour de 2027.</p>
+    </div>
+  </section>
+  <div class="tr-tip" id="tip"></div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const nf = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 0 });
+  const nf1 = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const fmt = (v) => (v == null || Number.isNaN(v) ? '—' : nf.format(Math.round(v)));
+  const signed = (v, f = fmt) => (v > 0 ? '+' : v < 0 ? '−' : '') + f(Math.abs(v));
+  const ORDER = ['DOC', 'CHAN', 'PAT', 'JULES'];
+  const PAGES = ['teams', 'mercato', 'notes'];
+  let active = 'teams';
+  let filter = 'All';
+  let sortKey = 'race_2026';
+  let sortDir = -1;
+
+  const show = (tab, push) => {
+    active = PAGES.includes(tab) ? tab : 'teams';
+    PAGES.forEach((p) => { $(p).hidden = p !== active; $('tab-' + p).setAttribute('aria-selected', String(p === active)); });
+    if (push !== false) dash.setLink(active === 'teams' ? '' : active);
+    render();
+  };
+  document.querySelectorAll('.tr-tab').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
+
+  const colorOf = (teams) => { const m = new Map(teams.map((t) => [t.team, t.color])); return (t) => m.get(t) || '#bbbbbb'; };
+  const tag = (team, color) => { const s = el('span', 'tr-seg'); const d = el('span', 'tr-dot'); d.style.background = color(team); d.style.marginRight = '0'; s.append(d, document.createTextNode(team)); return s; };
+  const cell = (node, cls) => { const td = el('td', cls); if (node instanceof Node) td.append(node); else td.textContent = node == null ? '' : String(node); return td; };
+  const avg = (a, k) => a.reduce((s, r) => s + r[k], 0) / a.length;
+  const sum = (a, k) => a.reduce((s, r) => s + r[k], 0);
+  const ord = (n) => (n === 1 ? '1er' : `${n}e`);
+
+  const tip = $('tip');
+  const showTip = (evt, lines) => {
+    tip.replaceChildren(...lines.map((l, i) => el('div', i === 0 ? 'tr-tip-h' : '', l)));
+    tip.style.display = 'block';
+    const host = $('race-season').getBoundingClientRect();
+    let x = evt.clientX - host.left + 12; const y = evt.clientY - host.top + 12;
+    if (x + tip.offsetWidth > host.width) x = Math.max(0, evt.clientX - host.left - tip.offsetWidth - 12);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  };
+  const hideTip = () => { tip.style.display = 'none'; };
+
+  const get = () => {
+    const t = dash.data('teams'), p = dash.data('players'), d = dash.data('draft');
+    if ([t, p, d].some((r) => r.status === 'error')) return { error: true };
+    if ([t, p, d].some((r) => r.status !== 'ok')) return null;
+    const teams = ORDER.map((n) => t.data.find((x) => x.team === n));
+    return { teams, players: p.data, draft: d.data, color: colorOf(t.data) };
+  };
+  const roster = (D, team) => D.players.filter((p) => p.team === team).sort((a, b) => b.race_2026 - a.race_2026);
+
+  const drawHeader = (D) => {
+    const s = D.teams.map((t) => ({ team: t.team, race: sum(roster(D, t.team), 'race_2026'), elo: avg(roster(D, t.team), 'elo') })).sort((a, b) => b.race - a.race);
+    const young = D.teams.map((t) => ({ team: t.team, age: avg(roster(D, t.team), 'age') })).sort((a, b) => a.age - b.age)[0];
+    $('takeaway').textContent = `Avant-saison : quatre équipes de six joueurs après le mercato de novembre. Sur le papier, ${s[0].team} aligne l'effectif qui a gagné le plus de points en 2026 (${fmt(s[0].race)} points Race, portés par ${roster(D, s[0].team).slice(0, 2).map((p) => p.short).join(' et ')}), devant ${s[1].team} (${fmt(s[1].race)}) ; ${young.team} est l'équipe la plus jeune (${nf1.format(young.age)} ans de moyenne). Le classement 2027 démarrera à la première mise à jour de la saison.`;
+  };
+
+  const drawCards = (D) => {
+    $('team-cards').classList.remove('dash-skeleton');
+    $('team-cards').replaceChildren(...D.teams.map((t) => {
+      const r = roster(D, t.team);
+      const card = el('div', 'tr-card tr-team'); card.style.borderTopColor = D.color(t.team);
+      const top = el('div', 'tr-team-top'); top.append(el('span', 'tr-team-name', t.team), el('span', '', `${ord(t.rank_2026)} en 2026 · ${fmt(t.total_2026)} pts`));
+      const k = el('div', 'tr-kpi3');
+      [[fmt(sum(r, 'race_2026')), 'Race 2026 des six'], [fmt(avg(r, 'elo')), 'Elo moyen'], [nf1.format(avg(r, 'age')), 'âge moyen']].forEach(([v, l]) => { const d = el('div'); d.append(el('b', '', v), el('span', '', l)); k.append(d); });
+      const ul = el('ul', 'tr-roster27');
+      r.forEach((p) => {
+        const li = el('li'); const n = el('span', '', p.short);
+        if (p.status === 'recrue') n.append(el('span', 'tr-new', `choix ${p.pick}`));
+        li.append(n, el('span', 'tr-r27', `ATP ${p.atp_rank} · Elo ${fmt(p.elo)}`)); ul.append(li);
+      });
+      const outs = D.draft.filter((x) => x.kind === 'lâché' && x.team === t.team).map((x) => D.players.find((p) => p.player === x.player).short);
+      const ins = r.filter((p) => p.status === 'recrue').sort((a, b) => a.pick - b.pick).map((p) => p.short);
+      const mv = el('div', 'tr-moves'); mv.append(el('b', '', 'Arrivées : '), document.createTextNode(ins.join(', ') + ' · '), el('b', '', 'Départs : '), document.createTextNode(outs.join(', ')));
+      card.append(top, k, ul, mv);
+      return card;
+    }));
+  };
+
+  const drawRace = (D) => {
+    const box = $('race-chart'); box.classList.remove('dash-skeleton'); box.replaceChildren();
+    const W = box.clientWidth || 640, rowH = 34, left = 58, right = 64, top = 4;
+    const data = D.teams.map((t) => ({ team: t.team, players: roster(D, t.team) })).map((d) => ({ ...d, total: sum(d.players, 'race_2026') })).sort((a, b) => b.total - a.total);
+    const H = top + data.length * (rowH + 10) + 22;
+    const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.total) * 1.02]).range([left, W - right]);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Points Race 2026 des six joueurs de chaque équipe');
+    svg.append('g').attr('class', 'tr-axis').attr('transform', `translate(0,${H - 20})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 110))).tickFormat((v) => nf.format(v)).tickSizeOuter(0));
+    data.forEach((d, i) => {
+      const y = top + i * (rowH + 10);
+      svg.append('text').attr('class', 'tr-lbl').attr('x', 0).attr('y', y + rowH / 2 + 4).text(d.team);
+      let acc = 0;
+      d.players.forEach((p, j) => {
+        const x0 = x(acc), x1 = x(acc + p.race_2026); acc += p.race_2026;
+        const shade = d3.color(D.color(d.team)); const fill = j % 2 ? shade.brighter(0.45) : shade;
+        svg.append('rect').attr('x', x0).attr('y', y).attr('width', Math.max(0, x1 - x0 - 1)).attr('height', rowH).attr('rx', 2).attr('fill', fill)
+          .on('mousemove', (e) => showTip(e, [`${p.full} (${d.team})`, `${fmt(p.race_2026)} points Race 2026`, `Rang ATP ${p.atp_rank}${p.status === 'recrue' ? ' · recrue, choix ' + p.pick : ''}`])).on('mouseleave', hideTip);
+        if (x1 - x0 > 52) svg.append('text').attr('class', 'tr-segtxt').attr('x', x0 + 5).attr('y', y + rowH / 2 + 4).text(p.short);
+      });
+      svg.append('text').attr('class', 'tr-lbl').attr('x', x(d.total) + 6).attr('y', y + rowH / 2 + 4).text(fmt(d.total));
+    });
+  };
+
+  const drawElo = (D) => {
+    const box = $('elo-chart'); box.classList.remove('dash-skeleton'); box.replaceChildren();
+    const all = D.players.filter((p) => p.team);
+    const lo = Math.floor((d3.min(all, (p) => p.elo) - 40) / 100) * 100, hi = Math.ceil(d3.max(all, (p) => p.elo) / 50) * 50;
+    D.teams.forEach((t) => {
+      const r = roster(D, t.team).slice().sort((a, b) => b.elo - a.elo);
+      const cellBox = el('div'); box.append(cellBox);
+      const lab = el('div', 'tr-mult-label'); lab.append(el('b', '', t.team), el('span', 'tr-sub', `moyenne ${fmt(avg(r, 'elo'))}`)); cellBox.append(lab);
+      const W = cellBox.clientWidth || 300, left = 84, right = 40, bh = 14, gap = 5, H = r.length * (bh + gap) + 20;
+      const x = d3.scaleLinear().domain([lo, hi]).range([left, W - right]);
+      const svg = d3.select(cellBox).append('svg').attr('width', W).attr('height', H);
+      svg.append('g').attr('class', 'tr-axis').attr('transform', `translate(0,${H - 18})`).call(d3.axisBottom(x).ticks(3).tickFormat((v) => nf.format(v)).tickSizeOuter(0));
+      r.forEach((p, i) => {
+        const y = i * (bh + gap);
+        svg.append('text').attr('class', 'tr-lbl').attr('x', 0).attr('y', y + bh - 3).text(p.short + (p.status === 'recrue' ? ' *' : ''));
+        svg.append('rect').attr('x', x(lo)).attr('y', y).attr('width', Math.max(0, x(p.elo) - x(lo))).attr('height', bh).attr('rx', 2).attr('fill', D.color(t.team))
+          .on('mousemove', (e) => showTip(e, [`${p.full}`, `Elo ${fmt(p.elo)} (${p.elo_rank}e)`, `Dur ${fmt(p.hard_elo)} · terre ${fmt(p.clay_elo)} · gazon ${fmt(p.grass_elo)}`])).on('mouseleave', hideTip);
+        svg.append('text').attr('class', 'tr-lbl-m').attr('x', x(p.elo) + 4).attr('y', y + bh - 3).text(fmt(p.elo));
+      });
+      const m = avg(r, 'elo');
+      svg.append('line').attr('x1', x(m)).attr('x2', x(m)).attr('y1', -2).attr('y2', H - 18).attr('stroke', 'var(--color-fg)').attr('stroke-dasharray', '3 3');
+    });
+    const n = el('p', 'tr-note', '* recrue du draft de novembre 2026.'); n.style.gridColumn = '1 / -1'; n.style.margin = '0'; box.append(n);
+  };
+
+  const drawAge = (D) => {
+    const box = $('age-chart'); box.classList.remove('dash-skeleton'); box.replaceChildren();
+    const pts = D.players.filter((p) => p.team || p.status === 'libre');
+    const W = box.clientWidth || 420, H = 330, m = { l: 44, r: 14, t: 10, b: 34 };
+    const x = d3.scaleLinear().domain([16, 41]).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([1450, 2330]).range([H - m.b, m.t]);
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Âge et Elo des joueurs');
+    svg.append('g').attr('class', 'tr-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(6).tickSizeOuter(0));
+    svg.append('g').attr('class', 'tr-axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => nf.format(v)).tickSizeOuter(0));
+    svg.append('text').attr('class', 'tr-tick').attr('x', W - m.r).attr('y', H - 4).attr('text-anchor', 'end').text('âge');
+    svg.append('text').attr('class', 'tr-tick').attr('x', m.l + 4).attr('y', m.t + 8).text('Elo');
+    const order = pts.slice().sort((a, b) => b.elo - a.elo);
+    const dots = order.map((p) => ({ p, cx: x(p.age), cy: y(p.elo) }));
+    dots.forEach(({ p, cx, cy }) => {
+      const free = !p.team;
+      svg.append('circle').attr('cx', cx).attr('cy', cy).attr('r', 5)
+        .attr('fill', free ? 'none' : D.color(p.team)).attr('stroke', free ? 'var(--color-fg-muted)' : 'var(--color-panel)').attr('stroke-width', free ? 1.5 : 1)
+        .on('mousemove', (e) => showTip(e, [p.full, `${p.team || 'non repêché'} · ${nf1.format(p.age)} ans`, `Elo ${fmt(p.elo)} · rang ATP ${p.atp_rank}`])).on('mouseleave', hideTip);
+    });
+    const boxes = dots.map(({ cx, cy }) => ({ x: cx - 5, y: cy - 5, w: 10, h: 10 }));
+    const hit = (r) => boxes.some((q) => r.x < q.x + q.w && q.x < r.x + r.w && r.y < q.y + q.h && q.y < r.y + r.h);
+    dots.forEach(({ p, cx, cy }) => {
+      const w = p.short.length * 6.1, h = 11;
+      const cand = [[cx + 8, cy - h / 2], [cx - 8 - w, cy - h / 2], [cx - w / 2, cy - 8 - h], [cx - w / 2, cy + 8], [cx + 7, cy - 12], [cx + 7, cy + 2], [cx - 7 - w, cy - 12], [cx - 7 - w, cy + 2]];
+      const ok = cand.map(([lx, ly]) => ({ x: lx, y: ly, w, h })).find((r) => r.x >= m.l + 2 && r.x + r.w <= W - 2 && r.y >= 0 && r.y + r.h <= H - m.b && !hit(r));
+      if (!ok) return;
+      boxes.push(ok);
+      svg.append('text').attr('class', p.team ? 'tr-lbl' : 'tr-lbl-m').attr('x', ok.x).attr('y', ok.y + h - 2).text(p.short);
+    });
+  };
+
+  const COLS = [
+    ['full', 'Joueur', 'tr-l'], ['team', 'Équipe', 'tr-l'], ['age', 'Âge', ''], ['country', 'Pays', 'tr-sec'], ['atp_rank', 'Rang ATP', ''], ['race_2026', 'Race 2026', ''],
+    ['w_2026', 'V–D 2026', 'tr-sec'], ['titles_2026', 'Titres', 'tr-sec'], ['elo', 'Elo', ''], ['elo_rank', 'Rang Elo', 'tr-sec'],
+    ['hard_elo', 'Dur', 'tr-sec'], ['clay_elo', 'Terre', 'tr-sec'], ['grass_elo', 'Gazon', 'tr-sec'], ['yelo', 'yElo', 'tr-sec'],
+  ];
+  const drawTable = (D) => {
+    const f = $('player-filter');
+    const opts = ['All', ...ORDER, 'libre'];
+    f.replaceChildren(...opts.map((o) => {
+      const b = el('button', 'tr-chip'); b.type = 'button'; b.setAttribute('aria-pressed', String(o === filter));
+      if (ORDER.includes(o)) { const d = el('span', 'tr-sw'); d.style.background = D.color(o); b.append(d); }
+      b.append(document.createTextNode(o === 'All' ? 'Toutes' : o === 'libre' ? 'Libres' : o));
+      b.addEventListener('click', () => { filter = o; drawTable(D); });
+      return b;
+    }));
+    $('players-card').querySelector('h2').textContent = filter === 'libre' ? 'Libres après le draft' : filter === 'All' ? 'Les 24 joueurs de la saison 2027' : `Les six joueurs de ${filter}`;
+    const head = $('player-table').querySelector('thead tr');
+    head.replaceChildren(...COLS.map(([k, label, cls]) => {
+      const th = el('th', cls); const b = el('button', '', label); b.type = 'button';
+      if (k === sortKey) b.setAttribute('aria-sort', sortDir < 0 ? 'descending' : 'ascending');
+      b.addEventListener('click', () => { if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = ['atp_rank', 'elo_rank', 'age', 'full', 'team', 'country'].includes(k) ? 1 : -1; } drawTable(D); });
+      th.append(b); return th;
+    }));
+    let rows = D.players.filter((p) => (filter === 'All' ? p.team : filter === 'libre' ? !p.team : p.team === filter));
+    rows = rows.slice().sort((a, b) => { const va = a[sortKey], vb = b[sortKey]; return (typeof va === 'string' ? va.localeCompare(vb, 'fr') : va - vb) * sortDir || b.race_2026 - a.race_2026; });
+    $('player-table').querySelector('tbody').replaceChildren(...rows.map((p) => {
+      const tr = el('tr'); const n = el('span', '', p.full);
+      if (p.status === 'recrue') n.append(el('span', 'tr-new', `choix ${p.pick}`));
+      const team = p.team ? tag(p.team, D.color) : el('span', 'tr-muted', p.dropped_by === 'CHEF' ? 'libéré par CHEF' : `lâché par ${p.dropped_by}`);
+      tr.append(cell(n, 'tr-l'), cell(team, 'tr-l'), cell(nf1.format(p.age)), cell(p.country, 'tr-sec'), cell(p.atp_rank), cell(fmt(p.race_2026)),
+        cell(`${p.w_2026}–${p.l_2026}`, 'tr-sec'), cell(p.titles_2026 || '—', 'tr-sec'), cell(fmt(p.elo)), cell(p.elo_rank, 'tr-sec'),
+        cell(fmt(p.hard_elo), 'tr-sec'), cell(fmt(p.clay_elo), 'tr-sec'), cell(fmt(p.grass_elo), 'tr-sec'), cell(fmt(p.yelo), 'tr-sec'));
+      if (p.title_events) tr.title = `Titres 2026 : ${p.title_events}`;
+      return tr;
+    }));
+  };
+
+  const drawMercato = (D) => {
+    const P = (n) => D.players.find((p) => p.player === n);
+    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Les quatre autres équipes ont lâché six joueurs et en ont repêché six, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner puis pris Rublev, PAT a choisi Jodar puis Gea, DOC Fonseca et CHAN Fils. Lehecka et Draper, libérés par CHEF, n'ont pas été repris.";
+    $('mercato-rules').replaceChildren(...[
+      "Chaque équipe annonce d'abord les joueurs qu'elle lâche ; elle a ensuite autant de choix que de joueurs lâchés.",
+      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix.",
+      "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
+      "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
+    ].map((t) => el('li', '', t)));
+    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. La correction du 30 novembre (Prizmic à la place de Paul chez CHAN depuis le 8 juin) inverse ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
+
+    const picksOrder = ['JULES', 'PAT', 'DOC', 'CHAN'];
+    const bal = [];
+    $('balance-table').querySelector('tbody').replaceChildren(...picksOrder.map((team) => {
+      const outs = D.draft.filter((x) => x.kind === 'lâché' && x.team === team).map((x) => P(x.player));
+      const ins = D.draft.filter((x) => x.kind === 'choix' && x.team === team).map((x) => P(x.player));
+      const after = roster(D, team);
+      const bef = [...after.filter((p) => p.status === 'conservé'), ...outs];
+      const rb = sum(bef, 'race_2026'), ra = sum(after, 'race_2026'), eb = avg(bef, 'elo'), ea = avg(after, 'elo');
+      const tr = el('tr');
+      const o = cell(outs.map((p) => `${p.short} (${fmt(p.race_2026)})`).join(', '), 'tr-l'); o.style.whiteSpace = 'normal';
+      const i = cell(ins.map((p) => `${p.short} (${fmt(p.race_2026)})`).join(', '), 'tr-l'); i.style.whiteSpace = 'normal';
+      const d1 = cell(signed(ra - rb), ra >= rb ? 'tr-pos-v' : 'tr-neg-v'); const d2 = cell(signed(ea - eb), ea >= eb ? 'tr-pos-v' : 'tr-neg-v');
+      tr.append(cell(tag(team, D.color), 'tr-l'), o, i, cell(fmt(rb), 'tr-sec'), cell(fmt(ra), 'tr-sec'), d1, cell(fmt(eb), 'tr-sec'), cell(fmt(ea), 'tr-sec'), d2);
+      bal.push({ team, d: ra - rb });
+      return tr;
+    }));
+
+    const mx = Math.max(...bal.map((b) => Math.abs(b.d)), 1);
+    const head = el('p', 'tr-note', 'Points Race 2026 gagnés par l\'effectif au mercato (arrivées moins départs) :'); head.style.margin = '0 0 4px';
+    $('balance-bars').replaceChildren(head, ...bal.slice().sort((a, b) => b.d - a.d).map((b) => {
+      const row = el('div', 'tr-bar-row'); const bar = el('div', 'tr-bar'); const f = el('span'); f.style.width = `${(Math.abs(b.d) / mx) * 100}%`; f.style.background = D.color(b.team); bar.append(f);
+      row.append(tag(b.team, D.color), bar, el('span', 'tr-r', signed(b.d))); return row;
+    }));
+    $('draft-table').querySelector('tbody').replaceChildren(...D.draft.filter((x) => x.kind === 'choix').sort((a, b) => a.n - b.n).map((x) => {
+      const p = P(x.player); const tr = el('tr');
+      tr.append(cell(x.n), cell(x.round, 'tr-sec'), cell(tag(x.team, D.color), 'tr-l'), cell(p.full, 'tr-l'), cell(nf1.format(p.age)), cell(p.atp_rank), cell(fmt(p.race_2026)), cell(`${fmt(p.elo)} (${ord(p.elo_rank)})`), cell(x.note, 'tr-l tr-sec'));
+      return tr;
+    }));
+
+    const pool = D.players.filter((p) => !p.team).sort((a, b) => b.elo - a.elo);
+    $('pool-table').querySelector('tbody').replaceChildren(...pool.map((p) => {
+      const tr = el('tr');
+      tr.append(cell(p.full, 'tr-l'), cell(tag(p.dropped_by, (t) => (t === 'CHEF' ? '#93c47d' : D.color(t))), 'tr-l'), cell(nf1.format(p.age)), cell(p.atp_rank), cell(fmt(p.race_2026)), cell(`${fmt(p.elo)} (${ord(p.elo_rank)})`), cell(`${p.w_2026}–${p.l_2026}`, 'tr-sec'));
+      return tr;
+    }));
+  };
+
+  function render() {
+    const D = get();
+    if (!D) return;
+    if (D.error) { $('takeaway').textContent = "Les données n'ont pas pu être chargées."; return; }
+    drawHeader(D);
+    if (active === 'teams') { drawCards(D); drawRace(D); drawElo(D); drawAge(D); drawTable(D); }
+    if (active === 'mercato') drawMercato(D);
+  }
+
+  dash.onData(render);
+  const named = location.hash.slice(1);
+  if (PAGES.includes(named)) show(named, false);
+})();
+</script>
+
+</div>
+<footer class="site-foot"><a href="../" style="color:inherit">← Toutes les saisons</a> · THE RACE 2027 · avant-saison · données Tennis Abstract et Tennis Explorer.</footer>
+</main>
+</body>
+</html>

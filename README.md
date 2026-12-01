@@ -2,7 +2,7 @@
 
 THE RACE is a five-team fantasy tennis league. This repository holds the public dashboards, approved professional-player datasets and the versioned weekly workflow.
 
-[All seasons](https://peozenou.github.io/race/) · [2026 dashboard](https://peozenou.github.io/race/2026/)
+[All seasons](https://peozenou.github.io/race/) · [2026 dashboard](https://peozenou.github.io/race/2026/) · [2027 pre-season](https://peozenou.github.io/race/2027/)
 
 ## Weekly workflow v2
 
@@ -57,6 +57,7 @@ GPT owns acquisition, data checks and release. Claude owns dashboard changes, bu
 | 2026/source/dashboard.html | Claude-maintained French dashboard source |
 | 2026/tools/build.py | Existing generated-page/version builder |
 | 2026/assets/ | Runtime, theme and vendored d3 |
+| 2027/ | Pre-season dashboard (teams and mercato): data/{teams,players,draft}.json, source/dashboard.html, tools/build.py; built with `python3 2027/tools/build.py`. Weekly 2027 datasets are not defined yet. |
 | history/ | Historical edition inputs; preserve unrelated work |
 | docs/production/ | Public production notes/evidence, without private approvals |
 | tools/race_v2/ | Deterministic four-phase private-state runner and tests |

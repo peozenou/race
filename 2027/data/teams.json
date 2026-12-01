@@ -1,0 +1,30 @@
+[
+{
+"team": "DOC",
+"color": "#f6b26b",
+"rank_2026": 2,
+"total_2026": 18151,
+"draft_slot": 3
+},
+{
+"team": "CHAN",
+"color": "#6fa8dc",
+"rank_2026": 3,
+"total_2026": 17765,
+"draft_slot": 4
+},
+{
+"team": "PAT",
+"color": "#8e7cc3",
+"rank_2026": 4,
+"total_2026": 14613,
+"draft_slot": 2
+},
+{
+"team": "JULES",
+"color": "#999999",
+"rank_2026": 5,
+"total_2026": 11912,
+"draft_slot": 1
+}
+]

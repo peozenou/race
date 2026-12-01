@@ -50,11 +50,20 @@
   <h1>THE RACE</h1>
   <p class="lede">Ligue de fantasy tennis entre amis : classements, duels entre équipes et statistiques des joueurs, saison par saison.</p>
 
-  <h2>Saison en cours</h2>
+  <h2>Prochaine saison</h2>
+  <a class="season" href="2027/">
+    <div>
+      <div class="season-year">2027<span class="season-tag">avant-saison</span></div>
+      <div class="season-sub">Les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.</div>
+    </div>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+
+  <h2>Saison 2026</h2>
   <a class="season" href="2026/">
     <div>
-      <div class="season-year">2026<span class="season-tag">en cours</span></div>
-      <div class="season-sub" id="s2026">Classement, duels et joueurs, mis à jour chaque lundi.</div>
+      <div class="season-year">2026<span class="season-tag">terminée</span></div>
+      <div class="season-sub" id="s2026">Classement, duels, joueurs et mercato.</div>
     </div>
     <span class="arrow" aria-hidden="true">→</span>
   </a>
@@ -71,7 +80,7 @@
   <footer>Données Tennis Abstract et Tennis Explorer.</footer>
 </main>
 <script>
-  // Show the current leader of the 2026 season under its card.
+  // Show the final winner of the 2026 season under its card.
   fetch('2026/data/hebdo.json', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((rows) => {
@@ -80,7 +89,7 @@
       if (!top) return;
       const n = new Intl.NumberFormat('fr-FR').format(top.total);
       const d = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(top.date + 'T00:00:00Z'));
-      document.getElementById('s2026').textContent = `Semaine ${last} (${d}) : ${top.team} en tête avec ${n} points.`;
+      document.getElementById('s2026').textContent = `Bilan final après la semaine ${last} (${d}) : ${top.team} vainqueur avec ${n} points.`;
     })
     .catch(() => {});
 </script>

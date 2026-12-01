@@ -1,0 +1,583 @@
+Rank,Player,Wins,Losses,yElo,k
+1,Jannik Sinner,44,3,2321.4,janniksinner
+2,Carlos Alcaraz,47,5,2281.0,carlosalcaraz
+3,Alexander Zverev,70,20,2114.7,alexanderzverev
+4,Alejandro Davidovich Fokina,33,16,2059.8,alejandrodavidovichfokina
+5,Taylor Fritz,47,25,2033.8,taylorfritz
+6,Ben Shelton,47,21,2004.9,benshelton
+7,Alex De Minaur,48,23,2004.3,alexdeminaur
+8,Daniil Medvedev,54,22,2004.0,daniilmedvedev
+9,Tommy Paul,49,22,1986.1,tommypaul
+10,Arthur Fils,42,18,1961.1,arthurfils
+11,Valentin Vacherot,29,19,1956.5,valentinvacherot
+12,Lorenzo Musetti,30,15,1955.6,lorenzomusetti
+13,Sebastian Korda,16,7,1952.9,sebastiankorda
+14,Novak Djokovic,21,10,1946.2,novakdjokovic
+15,Jiri Lehecka,40,22,1943.8,jirilehecka
+16,Joao Fonseca,20,13,1939.6,joaofonseca
+17,Casper Ruud,37,22,1936.2,casperruud
+18,Rafael Jodar,56,23,1935.1,rafaeljodar
+19,Felix Auger Aliassime,38,19,1928.2,felixaugeraliassime
+20,Stefanos Tsitsipas,43,23,1927.2,stefanostsitsipas
+21,Frances Tiafoe,45,23,1923.6,francestiafoe
+22,Hubert Hurkacz,40,25,1914.8,huberthurkacz
+23,Jan Lennard Struff,29,27,1910.4,janlennardstruff
+24,Alex Michelsen,41,26,1898.8,alexmichelsen
+25,Nuno Borges,35,31,1877.7,nunoborges
+26,Brandon Nakashima,36,23,1877.7,brandonnakashima
+27,Arthur Gea,48,19,1877.1,arthurgea
+28,Learner Tien,34,22,1877.0,learnertien
+29,Daniel Merida Aguilar,45,23,1869.5,danielmeridaaguilar
+30,Matteo Berrettini,25,20,1867.2,matteoberrettini
+31,Karen Khachanov,28,24,1867.0,karenkhachanov
+32,Luca Van Assche,47,26,1864.5,lucavanassche
+33,Jakub Mensik,38,23,1862.1,jakubmensik
+34,Alexander Bublik,31,22,1860.9,alexanderbublik
+35,Alexander Blockx,37,19,1854.7,alexanderblockx
+36,Dylan Dietrich,25,7,1848.1,dylandietrich
+37,Roman Safiullin,39,18,1834.8,romansafiullin
+38,Quentin Halys,40,32,1829.5,quentinhalys
+39,Alex Molcan,38,21,1828.9,alexmolcan
+40,Botic Van De Zandschulp,31,27,1815.0,boticvandezandschulp
+41,Flavio Cobolli,37,28,1814.5,flaviocobolli
+42,Tallon Griekspoor,21,26,1814.0,tallongriekspoor
+43,Francisco Cerundolo,38,23,1812.4,franciscocerundolo
+44,Rinky Hijikata,40,33,1811.1,rinkyhijikata
+45,Thiago Agustin Tirante,37,26,1809.0,thiagoagustintirante
+46,Terence Atmane,24,27,1807.6,terenceatmane
+47,Denis Shapovalov,22,22,1805.6,denisshapovalov
+48,Francesco Passaro,33,18,1801.8,francescopassaro
+49,Thiago Seyboth Wild,49,18,1798.8,thiagoseybothwild
+50,Arthur Fery,32,19,1796.4,arthurfery
+51,Toby Samuel,46,20,1789.8,tobysamuel
+52,Ethan Quinn,24,18,1789.5,ethanquinn
+53,Juan Manuel Cerundolo,39,28,1785.0,juanmanuelcerundolo
+54,Ignacio Buse,33,25,1780.2,ignaciobuse
+55,Titouan Droguet,50,24,1777.3,titouandroguet
+56,Cameron Norrie,24,25,1777.3,cameronnorrie
+57,Alejandro Tabilo,40,31,1775.3,alejandrotabilo
+58,Andrey Rublev,33,23,1770.3,andreyrublev
+59,Ugo Humbert,29,27,1769.1,ugohumbert
+60,Holger Rune,6,4,1767.0,holgerrune
+61,Otto Virtanen,46,28,1766.4,ottovirtanen
+62,Soon Woo Kwon,33,10,1766.0,soonwookwon
+63,Jerome Kym,31,19,1763.2,jeromekym
+64,Nishesh Basavareddy,40,19,1762.6,nisheshbasavareddy
+65,Luciano Darderi,36,27,1759.0,lucianodarderi
+66,Facundo Diaz Acosta,53,21,1757.5,facundodiazacosta
+67,Eliot Spizzirri,7,5,1757.1,eliotspizzirri
+68,Clement Chidekh,54,25,1755.4,clementchidekh
+69,Raphael Collignon,36,19,1755.3,raphaelcollignon
+70,Jenson Brooksby,21,25,1755.0,jensonbrooksby
+71,Zizou Bergs,33,30,1753.6,zizoubergs
+72,Tomas Machac,21,20,1750.1,tomasmachac
+73,Jaume Munar,21,23,1750.0,jaumemunar
+74,Nikoloz Basilashvili,35,34,1748.3,nikolozbasilashvili
+75,Adrian Mannarino,28,37,1745.7,adrianmannarino
+76,Pablo Carreno Busta,32,23,1745.2,pablocarrenobusta
+77,Mariano Navone,29,27,1745.2,marianonavone
+78,Kamil Majchrzak,22,23,1738.7,kamilmajchrzak
+79,Yannick Hanfmann,30,26,1737.1,yannickhanfmann
+80,Coleman Wong,51,32,1733.0,colemanwong
+81,Mattia Bellucci,34,30,1731.1,mattiabellucci
+82,Dalibor Svrcina,40,28,1727.2,daliborsvrcina
+83,Fabian Marozsan,24,24,1723.7,fabianmarozsan
+84,Bu Yunchaokete,31,21,1723.2,buyunchaokete
+85,Laslo Djere,35,20,1722.1,laslodjere
+86,Adolfo Daniel Vallejo,46,27,1721.6,adolfodanielvallejo
+87,Dino Prizmic,39,22,1720.7,dinoprizmic
+88,Benjamin Bonzi,39,30,1719.6,benjaminbonzi
+89,Daniel Altmaier,28,35,1716.2,danielaltmaier
+90,Yosuke Watanuki,16,12,1715.0,yosukewatanuki
+91,Arthur Rinderknech,21,27,1713.1,arthurrinderknech
+92,Kyrian Jacquet,38,22,1711.8,kyrianjacquet
+93,Lloyd Harris,35,17,1709.6,lloydharris
+94,Tomas Martin Etcheverry,29,28,1708.9,tomasmartinetcheverry
+95,Matej Dodig,40,24,1707.0,matejdodig
+96,Jan Kumstat,23,7,1706.4,jankumstat
+97,Rei Sakamoto,41,26,1705.7,reisakamoto
+98,Jaime Faria,51,30,1702.6,jaimefaria
+99,Camilo Ugo Carabelli,29,26,1701.9,camilougocarabelli
+100,Jacob Fearnley,35,28,1700.6,jacobfearnley
+101,Jack Draper,8,7,1699.0,jackdraper
+102,Emilio Nava,27,21,1695.8,emilionava
+103,Jan Choinski,34,24,1694.0,janchoinski
+104,Borna Gojo,40,18,1692.3,bornagojo
+105,Andrea Vavassori,7,3,1691.5,andreavavassori
+106,Jurij Rodionov,47,27,1690.2,jurijrodionov
+107,Martin Damm,33,28,1689.6,martindamm
+108,Lorenzo Sonego,19,25,1685.3,lorenzosonego
+109,Pavel Kotov,30,13,1685.2,pavelkotov
+110,Ilia Simakin,39,17,1682.8,iliasimakin
+111,Oliver Tarvet,17,6,1682.4,olivertarvet
+112,Matteo Arnaldi,20,21,1681.0,matteoarnaldi
+113,Alexander Ritschard,8,3,1680.5,alexanderritschard
+114,Alexei Popyrin,13,23,1679.4,alexeipopyrin
+115,Zsombor Piros,52,24,1673.9,zsomborpiros
+116,Joao Lucas Reis Da Silva,34,27,1667.9,joaolucasreisdasilva
+117,Michael Zheng,33,19,1666.8,michaelzheng
+118,Christopher Oconnell,24,23,1665.8,christopheroconnell
+119,Matheus Pucinelli De Almeida,36,20,1661.6,matheuspucinellidealmeida
+120,Miomir Kecmanovic,25,31,1660.9,miomirkecmanovic
+121,Harold Mayot,32,20,1659.8,haroldmayot
+122,Liam Draxl,40,26,1659.4,liamdraxl
+123,Sascha Gueymard Wayenburg,30,28,1657.5,saschagueymardwayenburg
+124,Kilian Feldbausch,34,15,1656.3,kilianfeldbausch
+125,Hamad Medjedovic,22,18,1654.9,hamadmedjedovic
+126,Marco Trungelliti,37,30,1654.0,marcotrungelliti
+127,Arthur Cazaux,3,2,1653.2,arthurcazaux
+128,Roman Andres Burruchaga,26,23,1652.5,romanandresburruchaga
+129,Leandro Riedi,17,12,1652.1,leandroriedi
+130,Chris Rodesch,23,12,1650.6,chrisrodesch
+131,Zachary Svajda,29,25,1643.0,zacharysvajda
+132,Sebastian Baez,39,31,1642.8,sebastianbaez
+133,Marton Fucsovics,9,17,1642.6,martonfucsovics
+134,Federico Cina,37,27,1641.9,federicocina
+135,Reilly Opelka,6,8,1640.2,reillyopelka
+136,Jason Kubler,5,2,1639.1,jasonkubler
+137,Andrea Guerrieri,28,18,1636.8,andreaguerrieri
+138,Mark Lajal,32,23,1636.7,marklajal
+139,Damir Dzumhur,26,32,1635.8,damirdzumhur
+140,Jesper De Jong,28,27,1635.3,jesperdejong
+141,Alexander Shevchenko,32,35,1635.2,alexandershevchenko
+142,Marin Cilic,14,18,1632.4,marincilic
+143,Adam Walton,39,31,1628.2,adamwalton
+144,Aleksandar Kovacevic,23,36,1624.6,aleksandarkovacevic
+145,Dominic Stricker,17,12,1623.1,dominicstricker
+146,Gael Monfils,5,10,1622.6,gaelmonfils
+147,Gabriel Diallo,12,21,1622.6,gabrieldiallo
+148,Moise Kouame,23,23,1621.9,moisekouame
+149,James Duckworth,28,31,1620.6,jamesduckworth
+150,Mees Rottgering,15,10,1620.4,meesrottgering
+151,Sho Shimabukuro,34,31,1618.1,shoshimabukuro
+152,Patrick Kypson,13,17,1617.7,patrickkypson
+153,Pablo Llamas Ruiz,36,21,1617.1,pablollamasruiz
+154,Yibing Wu,27,21,1616.6,yibingwu
+155,Hugo Dellien,54,29,1614.8,hugodellien
+156,Pedro Martinez,36,31,1612.3,pedromartinez
+157,Inaki Montes De La Torre,25,16,1606.6,inakimontesdelatorre
+158,Clement Tabur,37,29,1606.1,clementtabur
+159,Tristan Boyer,29,21,1603.2,tristanboyer
+160,Sebastian Gorzny,16,12,1602.8,sebastiangorzny
+161,Billy Harris,30,36,1602.7,billyharris
+162,Vit Kopriva,26,31,1602.7,vitkopriva
+163,Tom Gentzsch,43,27,1602.5,tomgentzsch
+164,Luka Mikrut,23,13,1600.5,lukamikrut
+165,Corentin Moutet,12,22,1600.4,corentinmoutet
+166,Cristian Garin,11,17,1598.4,cristiangarin
+167,Mika Brunold,24,14,1597.8,mikabrunold
+168,Daniel Vallejo,3,1,1597.2,danielvallejo
+169,Matteo Martineau,27,24,1597.0,matteomartineau
+170,Marat Sharipov,18,12,1595.5,maratsharipov
+171,Alibek Kachmazov,6,2,1594.7,alibekkachmazov
+172,Grigor Dimitrov,13,21,1594.3,grigordimitrov
+173,Hugo Gaston,35,33,1591.2,hugogaston
+174,Nikolas Sanchez Izquierdo,40,28,1588.9,nikolassanchezizquierdo
+175,Nicolai Budkov Kjaer,35,35,1588.8,nicolaibudkovkjaer
+176,Jordan Thompson,3,2,1588.8,jordanthompson
+177,Sebastian Ofner,29,25,1587.9,sebastianofner
+178,Jay Dylan Hara Friend,27,16,1585.8,jaydylanharafriend
+179,Lukas Klein,4,3,1585.6,lukasklein
+180,Marvin Moeller,29,14,1585.4,marvinmoeller
+181,Andres Andrade,34,26,1583.1,andresandrade
+182,Abedallah Shelbayh,23,26,1582.6,abedallahshelbayh
+183,Lukas Neumayer,37,28,1581.0,lukasneumayer
+184,Taro Daniel,32,20,1580.4,tarodaniel
+185,Pierre Hugues Herbert,22,22,1578.2,pierrehuguesherbert
+186,Ilya Ivashka,22,13,1576.2,ilyaivashka
+187,Felix Balshaw,24,16,1575.0,felixbalshaw
+188,Aidan Mayo,25,18,1575.0,aidanmayo
+189,Marcos Giron,26,31,1572.8,marcosgiron
+190,Elmer Moller,30,30,1572.7,elmermoller
+191,Giovanni Mpetshi Perricard,17,24,1572.0,giovannimpetshiperricard
+192,Juan Manuel La Serna,41,23,1571.9,juanmanuellaserna
+193,Gabriel Debru,8,3,1571.5,gabrieldebru
+194,Jack Pinnington Jones,22,22,1571.3,jackpinningtonjones
+195,Kei Nishikori,7,10,1570.7,keinishikori
+196,Gustavo Heide,43,26,1570.6,gustavoheide
+197,Bernard Tomic,33,26,1569.9,bernardtomic
+198,Martin Landaluce,26,31,1569.0,martinlandaluce
+199,Marc Andrea Huesler,16,15,1565.5,marcandreahuesler
+200,Guido Ivan Justo,45,28,1565.4,guidoivanjusto
+201,Henrique Rocha,37,27,1564.6,henriquerocha
+202,Matyas Fuele,3,2,1564.6,matyasfuele
+203,Michele Ribecai,25,24,1564.2,micheleribecai
+204,Aleksandar Vukic,25,30,1563.9,aleksandarvukic
+205,Max Basing,16,9,1562.3,maxbasing
+206,Darwin Blanch,35,30,1561.6,darwinblanch
+207,Shunsuke Mitsui,4,2,1561.3,shunsukemitsui
+208,Edas Butvilas,33,30,1561.1,edasbutvilas
+209,Arthur Bouquier,4,5,1560.6,arthurbouquier
+210,Stefanos Sakellaridis,39,27,1559.7,stefanossakellaridis
+211,Vilius Gaubas,33,30,1557.4,viliusgaubas
+212,Stefan Kozlov,23,25,1556.1,stefankozlov
+213,Max Alcala Gurri,34,16,1555.9,maxalcalagurri
+214,Lucas Poullain,14,10,1553.9,lucaspoullain
+215,Cruz Hewitt,12,10,1553.4,cruzhewitt
+216,Tristan Schoolkate,37,29,1553.0,tristanschoolkate
+217,Marco Cecchinato,42,31,1551.6,marcocecchinato
+218,Yaroslav Demin,6,4,1550.5,yaroslavdemin
+219,Michael Mmoh,34,23,1548.6,michaelmmoh
+220,Stan Wawrinka,11,26,1548.5,stanwawrinka
+221,Omar Jasika,19,20,1546.0,omarjasika
+222,Guy Den Ouden,15,19,1545.5,guydenouden
+223,Sander Jong,4,3,1544.6,sanderjong
+224,Seong Chan Hong,3,5,1544.5,seongchanhong
+225,Luca Nardi,17,21,1544.0,lucanardi
+226,Valentin Royer,25,33,1542.3,valentinroyer
+227,Joshua Sheehy,3,1,1541.2,joshuasheehy
+228,August Holmgren,31,31,1540.7,augustholmgren
+229,Maxim Mrva,33,27,1539.5,maximmrva
+230,Dusan Lajovic,29,30,1539.3,dusanlajovic
+231,Roberto Bautista Agut,9,19,1538.9,robertobautistaagut
+232,Alexandre Muller,20,28,1538.8,alexandremuller
+233,Jordan Lee,4,3,1538.4,jordanlee
+234,Juncheng Shang,9,13,1537.1,junchengshang
+235,George Loffhagen,9,9,1536.7,georgeloffhagen
+236,J J Wolf,17,14,1536.4,jjwolf
+237,Rodrigo Pacheco Mendez,28,21,1535.9,rodrigopachecomendez
+238,Daniil Glinka,34,33,1531.5,daniilglinka
+239,Matthew William Donald,9,8,1530.5,matthewwilliamdonald
+240,Keisuke Saitoh,3,1,1529.7,keisukesaitoh
+241,Matisse Bobichon,4,4,1529.2,matissebobichon
+242,Dhakshineswar Suresh,13,10,1527.6,dhakshineswarsuresh
+243,Daniel Masur,8,9,1526.8,danielmasur
+244,Giles Hussey,15,12,1526.1,gileshussey
+245,Henry Searle,19,13,1525.7,henrysearle
+246,Keegan Rice,5,5,1525.3,keeganrice
+247,Daniel Milavsky,21,20,1524.9,danielmilavsky
+248,Kimmer Coppejans,32,29,1524.8,kimmercoppejans
+249,Pedro Vives Marcos,7,5,1524.3,pedrovivesmarcos
+250,Franco Roncadelli,37,25,1522.5,francoroncadelli
+251,Thijs Boogaard,4,5,1521.9,thijsboogaard
+252,Spencer Johnson,8,6,1521.2,spencerjohnson
+253,Vitaliy Sachko,25,27,1521.1,vitaliysachko
+254,Timo Legout,12,8,1520.4,timolegout
+255,Carlo Alberto Caniato,20,20,1517.7,carloalbertocaniato
+256,Nerman Fatic,8,10,1516.9,nermanfatic
+257,Sebastian Dominko,5,3,1516.8,sebastiandominko
+258,Aziz Dougaz,13,15,1516.1,azizdougaz
+259,Mikhail Kukushkin,17,16,1515.4,mikhailkukushkin
+260,Sumit Nagal,27,29,1514.1,sumitnagal
+261,Nicolas Mejia,33,29,1512.9,nicolasmejia
+262,Andrea Pellegrino,31,26,1512.1,andreapellegrino
+263,Nikolai Barsukov,3,3,1511.8,nikolaibarsukov
+264,Benjamin Hassan,16,18,1511.6,benjaminhassan
+265,Christoph Negritu,5,4,1510.9,christophnegritu
+266,Lautaro Midon,40,27,1508.9,lautaromidon
+267,Stefano Travaglia,30,30,1508.9,stefanotravaglia
+268,Gonzalo Bueno,39,32,1507.9,gonzalobueno
+269,Yi Zhou,28,26,1507.6,yizhou
+270,Bryce Nakashima,3,3,1507.0,brycenakashima
+271,Genaro Alberto Olivieri,30,32,1506.8,genaroalbertoolivieri
+272,Thanasi Kokkinakis,4,7,1506.1,thanasikokkinakis
+273,Jonas Forejtek,21,23,1505.9,jonasforejtek
+274,Kasidit Samrej,17,15,1505.5,kasiditsamrej
+275,Juan Carlos Prado Angelo,34,29,1504.0,juancarlospradoangelo
+276,Maks Kasnikowski,28,28,1502.8,makskasnikowski
+277,Paul Inchauspe,7,4,1502.6,paulinchauspe
+278,Joaquin Aguilar Cardozo,13,13,1501.0,joaquinaguilarcardozo
+279,Timofey Skatov,33,30,1500.6,timofeyskatov
+280,Andre Ilagan,28,24,1500.2,andreilagan
+281,Svyatoslav Gulin,11,14,1498.8,svyatoslavgulin
+282,Francesco Maestrelli,25,31,1496.0,francescomaestrelli
+283,Tommaso Compagnucci,11,7,1494.7,tommasocompagnucci
+284,Hyeon Chung,5,7,1492.4,hyeonchung
+285,Luka Pavlovic,25,25,1492.2,lukapavlovic
+286,Federico Agustin Gomez,20,24,1492.2,federicoagustingomez
+287,Yanaki Milev,9,6,1490.9,yanakimilev
+288,Giulio Zeppieri,4,5,1490.9,giuliozeppieri
+289,Alejandro Moro Canas,34,28,1490.5,alejandromorocanas
+290,Charles Broom,19,18,1490.2,charlesbroom
+291,Nicolas Kicker,22,23,1490.1,nicolaskicker
+292,Radu Mihai Papoe,10,7,1490.0,radumihaipapoe
+293,Henry Bernet,9,16,1489.1,henrybernet
+294,Stefan Dostanic,18,11,1489.0,stefandostanic
+295,Francisco Comesana,22,30,1488.9,franciscocomesana
+296,Valerio Aboian,26,23,1488.7,valerioaboian
+297,Norbert Gombos,15,21,1488.5,norbertgombos
+298,Felix Gill,27,25,1487.9,felixgill
+299,Duncan Chan,4,8,1487.9,duncanchan
+300,Oleksandr Ovcharenko,3,2,1487.6,oleksandrovcharenko
+301,Diego Dedura Palomero,29,28,1485.8,diegodedurapalomero
+302,Thiago Monteiro,27,24,1485.7,thiagomonteiro
+303,Jamie Mackenzie,4,6,1485.3,jamiemackenzie
+304,Philip Henning,19,18,1484.2,philiphenning
+305,Adrian Andreev,7,4,1483.8,adrianandreev
+306,Cosme Rolland De Ravel,5,4,1482.8,cosmerollandderavel
+307,Yanki Erel,11,9,1480.5,yankierel
+308,Daniel Rincon,26,26,1478.9,danielrincon
+309,Filip Misolic,6,10,1478.7,filipmisolic
+310,Max Hans Rehberg,24,23,1476.8,maxhansrehberg
+311,Ryan Seggerman,7,5,1476.6,ryanseggerman
+312,Alejo Sanchez Quilez,12,16,1476.4,alejosanchezquilez
+313,Quinn Vandecasteele,7,7,1476.3,quinnvandecasteele
+314,Igor Ribeiro Marcondes,19,19,1475.7,igorribeiromarcondes
+315,Ugo Blanchet,17,25,1475.7,ugoblanchet
+316,Lilian Marmousez,4,4,1474.3,lilianmarmousez
+317,Jie Cui,13,18,1473.9,jiecui
+318,Kriish Tyagi,4,2,1473.5,kriishtyagi
+319,Felipe Meligeni Alves,16,21,1473.1,felipemeligenialves
+320,Tibo Colson,6,5,1472.8,tibocolson
+321,Shintaro Mochizuki,22,38,1472.7,shintaromochizuki
+322,Emilien Demanet,3,2,1472.7,emiliendemanet
+323,Remy Bertola,27,31,1472.7,remybertola
+324,Oliver Crawford,14,14,1471.9,olivercrawford
+325,Yu Hsiou Hsu,23,26,1471.6,yuhsiouhsu
+326,Li Tu,14,12,1471.2,litu
+327,Roberto Carballes Baena,22,23,1469.0,robertocarballesbaena
+328,Juan Pablo Varillas,33,28,1468.1,juanpablovarillas
+329,Yannick Alexandrescou,3,4,1467.8,yannickalexandrescou
+330,Dane Sweeny,26,25,1467.0,danesweeny
+331,Facundo Mena,24,23,1466.9,facundomena
+332,Enrico Dalla Valle,23,23,1466.4,enricodallavalle
+333,Zhizhen Zhang,18,27,1464.7,zhizhenzhang
+334,Massimo Giunta,12,14,1464.0,massimogiunta
+335,Alex Barrena,32,33,1463.9,alexbarrena
+336,Ryo Tabata,3,3,1463.8,ryotabata
+337,Max Houkes,14,19,1463.8,maxhoukes
+338,Justin Boulais,11,15,1463.8,justinboulais
+339,Joel Schwaerzler,36,31,1462.5,joelschwaerzler
+340,Khololwam Montsi,3,3,1462.0,khololwammontsi
+341,Alexis Galarneau,37,30,1461.6,alexisgalarneau
+342,Rio Noguchi,32,25,1461.5,rionoguchi
+343,Oriol Roca Batalla,17,21,1461.5,oriolrocabatalla
+344,Dusan Obradovic,3,2,1461.5,dusanobradovic
+345,Harry Wendelken,30,25,1460.5,harrywendelken
+346,Samuele Pieri,11,16,1458.3,samuelepieri
+347,Lorenzo Giustino,31,31,1458.0,lorenzogiustino
+348,Eero Vasa,5,9,1457.1,eerovasa
+349,Jack Kennedy,12,12,1456.4,jackkennedy
+350,Alex Bolt,22,22,1455.6,alexbolt
+351,Liam Broady,30,27,1454.1,liambroady
+352,Philip Sekulic,15,17,1452.6,philipsekulic
+353,Cezar Cretu,18,17,1452.3,cezarcretu
+354,Max Purcell,6,5,1452.1,maxpurcell
+355,Nick Hardt,19,15,1452.1,nickhardt
+356,Mats Rosenkranz,3,3,1450.6,matsrosenkranz
+357,Lorenzo Claverie,3,3,1450.1,lorenzoclaverie
+358,Dimitar Kuzmanov,20,23,1449.7,dimitarkuzmanov
+359,Buvaysar Gadamauri,23,20,1449.4,buvaysargadamauri
+360,Hunter Heck,3,3,1447.3,hunterheck
+361,Braden Shick,18,17,1446.2,bradenshick
+362,Tomas Barrios Vera,30,33,1446.1,tomasbarriosvera
+363,Colton Smith,25,26,1443.6,coltonsmith
+364,Manish Sureshkumar,3,4,1443.3,manishsureshkumar
+365,Chun Hsin Tseng,27,27,1443.3,chunhsintseng
+366,Gianluca Cadenasso,21,20,1443.3,gianlucacadenasso
+367,Murphy Cassone,16,24,1443.0,murphycassone
+368,Martin Krumich,26,26,1441.6,martinkrumich
+369,Rudolf Molleker,5,6,1441.5,rudolfmolleker
+370,Hamish Stewart,12,8,1440.7,hamishstewart
+371,Calvin Hemery,25,25,1440.6,calvinhemery
+372,Juan Cruz Martin Manzano,13,14,1440.1,juancruzmartinmanzano
+373,Moez Echargui,17,35,1440.0,moezechargui
+374,Mackenzie Mcdonald,17,27,1438.0,mackenziemcdonald
+375,Gauthier Onclin,24,23,1437.3,gauthieronclin
+376,Henri Squire,20,25,1435.4,henrisquire
+377,Anton Matusevich,8,10,1435.3,antonmatusevich
+378,Lukas Pokorny,3,5,1435.0,lukaspokorny
+379,Petr Bar Biryukov,23,24,1432.7,petrbarbiryukov
+380,Mika Petkovic,6,13,1432.2,mikapetkovic
+381,Nicolas Jarry,5,12,1432.2,nicolasjarry
+382,Mario Gonzalez Fernandez,3,3,1431.5,mariogonzalezfernandez
+383,Christian Langmo,11,17,1431.4,christianlangmo
+384,Miguel Tobon,15,21,1431.4,migueltobon
+385,Pol Martin Tiffon,29,25,1430.5,polmartintiffon
+386,Dali Blanch,22,18,1429.6,daliblanch
+387,Fajing Sun,31,28,1429.2,fajingsun
+388,Lui Maxted,8,9,1428.3,luimaxted
+389,Carlos Taberner,9,12,1427.0,carlostaberner
+390,Oleksii Krutykh,4,8,1426.9,oleksiikrutykh
+391,James Trotter,9,15,1426.5,jamestrotter
+392,Luca Potenza,4,7,1425.9,lucapotenza
+393,Alexander Donski,7,6,1425.0,alexanderdonski
+394,Mathys Erhard,14,18,1424.5,mathyserhard
+395,Johannus Monday,14,12,1423.8,johannusmonday
+396,David Jorda Sanchis,18,24,1423.7,davidjordasanchis
+397,Timofei Derepasko,3,3,1423.7,timofeiderepasko
+398,Georgii Kravchenko,8,10,1423.7,georgiikravchenko
+399,Hynek Barton,27,27,1423.4,hynekbarton
+400,Carlos Sanchez Jover,16,20,1423.4,carlossanchezjover
+401,Carlos Maria Zarate,11,15,1423.2,carlosmariazarate
+402,Alan Magadan,11,14,1422.3,alanmagadan
+403,Patrick Maloney,4,6,1421.5,patrickmaloney
+404,Yuta Shimizu,19,20,1420.7,yutashimizu
+405,Andres Santamarta Roig,4,6,1420.6,andressantamartaroig
+406,Stefan Palosi,7,8,1419.8,stefanpalosi
+407,Milos Karol,3,6,1419.5,miloskarol
+408,Luis Guto Miguel,12,11,1419.4,luisgutomiguel
+409,Mitchell Krueger,12,21,1418.8,mitchellkrueger
+410,Filippo Romano,18,19,1417.5,filipporomano
+411,Max Schoenhaus,16,18,1417.1,maxschoenhaus
+412,Max Dahlin,3,5,1416.8,maxdahlin
+413,Gijs Brouwer,6,7,1415.4,gijsbrouwer
+414,Duje Ajdukovic,16,20,1415.1,dujeajdukovic
+415,Thomas Faurel,15,22,1413.7,thomasfaurel
+416,Eliakim Coulibaly,13,12,1411.7,eliakimcoulibaly
+417,Petr Nesterov,14,13,1409.5,petrnesterov
+418,Daniil Ostapenkov,6,6,1408.9,daniilostapenkov
+419,Ozan Baris,5,8,1407.6,ozanbaris
+420,Frederico Ferreira Silva,19,25,1406.5,fredericoferreirasilva
+421,Hayato Matsuoka,17,23,1406.3,hayatomatsuoka
+422,Alex Martinez,6,7,1406.0,alexmartinez
+423,Jacopo Vasami,11,15,1404.9,jacopovasami
+424,Jay Clarke,25,30,1404.2,jayclarke
+425,Paul Jubb,9,10,1401.7,pauljubb
+426,Federico Bondioli,14,17,1401.2,federicobondioli
+427,Izan Almazan Valiente,7,8,1399.0,izanalmazanvaliente
+428,Enzo Aguiard,7,8,1397.3,enzoaguiard
+429,David Goffin,3,12,1397.2,davidgoffin
+430,Zdenek Kolar,28,35,1396.9,zdenekkolar
+431,Naoya Honda,5,7,1396.1,naoyahonda
+432,Andrej Nedic,25,21,1394.5,andrejnedic
+433,Alec Beckley,3,3,1393.4,alecbeckley
+434,Arthur Weber,7,8,1392.5,arthurweber
+435,Olle Wallin,8,13,1391.5,ollewallin
+436,Luca Staeheli,5,7,1391.0,lucastaeheli
+437,Ivan Marrero Curbelo,9,9,1390.4,ivanmarrerocurbelo
+438,Daniel Elahi Galan,19,28,1389.6,danielelahigalan
+439,Marek Gengel,8,7,1389.0,marekgengel
+440,Ryan Nijboer,6,8,1389.0,ryannijboer
+441,Sandro Kopp,19,26,1388.9,sandrokopp
+442,Johan Nikles,7,9,1388.6,johannikles
+443,Erik Arutiunian,4,6,1387.5,erikarutiunian
+444,Karim Bennani,5,6,1387.2,karimbennani
+445,Akira Santillan,17,20,1386.9,akirasantillan
+446,Corentin Denolly,4,8,1385.9,corentindenolly
+447,Keegan Smith,27,27,1385.7,keegansmith
+448,Miguel Damas,20,28,1385.1,migueldamas
+449,Pedro Boscardin Dias,25,30,1384.9,pedroboscardindias
+450,Juan Bautista Torres,24,27,1384.1,juanbautistatorres
+451,Patrick Brady,4,4,1383.3,patrickbrady
+452,Bor Artnak,5,6,1382.4,borartnak
+453,Benito Sanchez Martinez,3,5,1381.8,benitosanchezmartinez
+454,Laurent Lokoli,6,10,1381.3,laurentlokoli
+455,Santiago Fa Rodriguez Taverna,12,18,1381.0,santiagofarodrigueztaverna
+456,Alastair Gray,19,21,1380.7,alastairgray
+457,Alex Marti Pujolras,3,6,1380.0,alexmartipujolras
+458,Matias Soto,25,21,1379.6,matiassoto
+459,Conner Huertas Del Pino,7,7,1379.2,connerhuertasdelpino
+460,Hugo Grenier,11,22,1378.7,hugogrenier
+461,Marc Polmans,5,9,1378.1,marcpolmans
+462,Francesco Forti,14,17,1376.8,francescoforti
+463,Olukayode Alafia Damina Ayeni,8,11,1376.4,olukayodealafiadaminaayeni
+464,Tiago Pereira,10,25,1376.2,tiagopereira
+465,Johan Alexander Rodriguez Rodriguez,4,5,1374.1,johanalexanderrodriguezrodriguez
+466,Yasutaka Uchiyama,9,9,1373.6,yasutakauchiyama
+467,Stefano Napolitano,17,19,1373.1,stefanonapolitano
+468,Raul Brancaccio,27,29,1371.7,raulbrancaccio
+469,Federico Coria,9,15,1371.6,federicocoria
+470,Filip Jeff Planinsek,4,4,1370.9,filipjeffplaninsek
+471,Nicolas Moreno De Alboran,3,7,1369.6,nicolasmorenodealboran
+472,Gerard Campana Lee,7,9,1368.6,gerardcampanalee
+473,Marko Topo,8,18,1367.9,markotopo
+474,Elias Ymer,16,25,1367.4,eliasymer
+475,Blake Ellis,15,15,1367.1,blakeellis
+476,Mili Poljicak,14,17,1366.8,milipoljicak
+477,Radu Albot,7,10,1365.8,radualbot
+478,Trevor Svajda,7,15,1364.4,trevorsvajda
+479,Javier Barranco Cosano,3,6,1361.9,javierbarrancocosano
+480,Tiago Torres,4,9,1361.0,tiagotorres
+481,Maxime Chazal,5,8,1359.9,maximechazal
+482,Pavel Lagutin,3,6,1357.7,pavellagutin
+483,Hiroki Moriya,11,14,1355.6,hirokimoriya
+484,Petr Brunclik,12,14,1355.0,petrbrunclik
+485,Alex Rybakov,6,12,1353.5,alexrybakov
+486,Federico Iannaccone,5,6,1352.2,federicoiannaccone
+487,Khumoun Sultanov,7,7,1348.1,khumounsultanov
+488,Gabi Adrian Boitan,5,9,1345.9,gabiadrianboitan
+489,Florent Bax,20,19,1345.2,florentbax
+490,Gabriele Piraino,9,16,1344.9,gabrielepiraino
+491,Florian Broska,11,11,1344.5,florianbroska
+492,Mert Alkaya,15,18,1343.7,mertalkaya
+493,Justin Engel,6,14,1343.6,justinengel
+494,Ivan Gakhov,8,10,1343.4,ivangakhov
+495,Lorenzo Carboni,5,13,1342.2,lorenzocarboni
+496,Lorenzo Angelini,3,6,1340.6,lorenzoangelini
+497,Robin Bertrand,10,16,1338.2,robinbertrand
+498,Lucio Ratti,8,11,1338.2,lucioratti
+499,Luciano Emanuel Ambrogi,14,17,1336.4,lucianoemanuelambrogi
+500,Eduardo Ribeiro,17,23,1335.6,eduardoribeiro
+501,Antoine Ghibaudo,13,15,1335.2,antoineghibaudo
+502,Andrea Collarini,9,11,1331.5,andreacollarini
+503,Lucas Andrade Da Silva,3,6,1329.1,lucasandradedasilva
+504,Dan Martin,4,8,1327.7,danmartin
+505,Tung Lin Wu,12,15,1327.4,tunglinwu
+506,Cannon Kingsley,7,10,1327.0,cannonkingsley
+507,Andrej Martin,7,11,1326.7,andrejmartin
+508,Daniel Michalski,15,21,1325.1,danielmichalski
+509,Jelle Sels,3,8,1322.7,jellesels
+510,Niels Mcdonald,8,14,1321.3,nielsmcdonald
+511,Kenta Miyoshi,9,11,1320.9,kentamiyoshi
+512,Ioannis Xilas,6,10,1319.6,ioannisxilas
+513,Hernan Casanova,16,16,1319.1,hernancasanova
+514,Niels Visker,9,14,1317.5,nielsvisker
+515,Alexander Vasilev,5,9,1316.9,alexandervasilev
+516,Colin Sinclair,3,6,1316.8,colinsinclair
+517,Ryan Dickerson,3,5,1315.2,ryandickerson
+518,Ognjen Milic,16,19,1314.2,ognjenmilic
+519,Beibit Zhukayev,9,13,1314.0,beibitzhukayev
+520,Ivan Ivanov,6,14,1312.7,ivanivanov
+521,Constantin Bittoun Kouzmine,6,11,1309.9,constantinbittounkouzmine
+522,Juan Alejandro Hernandez Serrano,9,17,1309.5,juanalejandrohernandezserrano
+523,Raphael Perot,6,13,1306.9,raphaelperot
+524,Edward Winter,14,18,1305.7,edwardwinter
+525,Arda Azkara,4,6,1305.2,ardaazkara
+526,Masamichi Imamura,9,16,1304.7,masamichiimamura
+527,Andres Martin,17,26,1303.5,andresmartin
+528,Ignacio Monzon,3,7,1302.7,ignaciomonzon
+529,Moerani Bouzige,3,10,1301.5,moeranibouzige
+530,James Mccabe,15,24,1301.2,jamesmccabe
+531,Sasi Kumar Mukund,4,7,1300.6,sasikumarmukund
+532,Gonzalo Villanueva,17,25,1299.3,gonzalovillanueva
+533,Alexandr Binda,7,12,1297.3,alexandrbinda
+534,San Hui Sin,3,8,1293.5,sanhuisin
+535,Maximus Jones,13,19,1293.4,maximusjones
+536,Manas Dhamne,15,21,1291.1,manasdhamne
+537,Karl Poling,4,9,1291.0,karlpoling
+538,Filip Cristian Jianu,10,22,1290.5,filipcristianjianu
+539,Gilles Arnaud Bailly,12,24,1290.4,gillesarnaudbailly
+540,Max Wiskandt,6,12,1290.2,maxwiskandt
+541,Jake Delaney,5,16,1289.1,jakedelaney
+542,Filip Peliwo,4,9,1284.6,filippeliwo
+543,Semen Pankin,5,10,1283.6,semenpankin
+544,Garrett Johns,8,16,1283.1,garrettjohns
+545,Andrew Fenty,4,12,1283.1,andrewfenty
+546,Tyler Zink,12,23,1282.3,tylerzink
+547,Luca Castelnuovo,7,14,1280.8,lucacastelnuovo
+548,Matthew Dellavedova,4,10,1279.8,matthewdellavedova
+549,Vadym Ursu,3,9,1279.0,vadymursu
+550,Amit Vales,3,7,1274.6,amitvales
+551,Mitsuki Wei Kang Leong,9,15,1273.7,mitsukiweikangleong
+552,Daniel Dutra Da Silva,5,16,1271.2,danieldutradasilva
+553,Tai Sach,3,6,1269.1,taisach
+554,Juan Pablo Ficovich,14,26,1264.5,juanpabloficovich
+555,Pierluigi Basile,5,11,1264.4,pierluigibasile
+556,Blaise Bicknell,10,19,1261.6,blaisebicknell
+557,Murkel Alejandro Dellien Velasco,14,21,1254.8,murkelalejandrodellienvelasco
+558,Nicolas Villalon,4,7,1254.6,nicolasvillalon
+559,Robert Strombachs,4,10,1254.2,robertstrombachs
+560,Joao Eduardo Schiessl,4,12,1251.9,joaoeduardoschiessl
+561,Michael Geerts,11,21,1249.5,michaelgeerts
+562,Dan Added,8,22,1247.1,danadded
+563,Oleg Prihodko,5,9,1244.5,olegprihodko
+564,Franco Ribero,3,7,1242.9,francoribero
+565,Kaichi Uchida,9,27,1240.6,kaichiuchida
+566,Denis Yevseyev,8,15,1231.9,denisyevseyev
+567,Sergey Fomin,15,18,1228.4,sergeyfomin
+568,Patrick Zahraj,5,14,1227.7,patrickzahraj
+569,Geoffrey Blancaneaux,6,18,1227.1,geoffreyblancaneaux
+570,Viktor Durasovic,3,15,1204.4,viktordurasovic
+571,Juan Estevez,8,18,1202.4,juanestevez
+572,Maximo Zeitune,3,12,1199.0,maximozeitune
+573,Franco Agamenone,16,25,1198.9,francoagamenone
+574,Samuel Heredia,3,9,1189.3,samuelheredia
+575,Lorenzo Joaquin Rodriguez,6,13,1187.8,lorenzojoaquinrodriguez
+576,Paulo Andre Saraiva Dos Santos,5,12,1187.2,pauloandresaraivadossantos
+577,Alvaro Guillen Meza,14,26,1184.9,alvaroguillenmeza
+578,Koki Matsuda,6,13,1183.7,kokimatsuda
+579,Pedro Sakamoto,4,16,1183.2,pedrosakamoto
+580,Thiago Cigarran,3,10,1181.4,thiagocigarran
+581,Bruno Fernandez,3,14,1171.8,brunofernandez
+582,Dominik Palan,4,12,1108.0,dominikpalan
