@@ -2215,7 +2215,7 @@ dash.calc('hist_departures', {
     2023: ["Corrigé : CHAN avait été oublié dans la mise à jour de la semaine 28 (semaines 28 à 32).", "Les points des joueurs s'arrêtent à la semaine 37 ; 11 petits écarts de calendrier avec HEBDO subsistent."],
     2024: ["Corrigé : deux cellules HEBDO de CHEF (semaines 2 et 24) ; rangs des adversaires ajoutés à partir des classements ATP hebdomadaires.", "Non résolu : en fin de saison, 240 points de duel pour CHEF dans HEBDO contre 230 d'après les matchs ; HEBDO conservé."],
     2025: ["Corrigé : l'onglet de la semaine 35 contenait la Race 2024 ; semaine reconstruite à partir de la semaine 34 et des points du Masters.", "Corrigé : duels recalculés match par match (la colonne HEBDO avait décroché), et semaine 12 de JULES.", "Non résolu : l'onglet Tennis Abstract de Kouame est vide, il n'a donc pas de matchs."],
-    2026: ["Édition terminée : classement final après la semaine 40 (23 novembre 2026).", "Corrigé le 30 novembre 2026 : chez CHAN, Prizmic a remplacé Paul le 8 juin, après Roland-Garros. Paul garde les 1 505 points Race acquis à cette date et Prizmic compte ce qu'il a gagné ensuite (+195) ; les duels suivent l'appartenance à la date du match. Totaux finaux : CHAN −1 245, DOC −5, PAT −10 ; DOC passe 2e et CHAN 3e."],
+    2026: ["Édition terminée : classement final après la semaine 40 (23 novembre 2026).", "Corrigé le 30 novembre 2026 : chez CHAN, Prizmic a remplacé Paul le 8 juin, après Roland-Garros. Paul garde les 1 505 points Race acquis à cette date et Prizmic compte ce qu'il a gagné ensuite (+195) ; les duels suivent l'appartenance à la date du match. Totaux finaux : CHAN −1 245, DOC −5, PAT −10 ; DOC passe 2e et CHAN 3e.", "Corrigé le 30 novembre 2026 (deuxième correction) : le 9 juin, chez JULES, Paul (libéré par CHAN) a remplacé Humbert et, chez DOC, Landaluce a remplacé Bernet. Humbert garde ses 820 points Race et Bernet ses 0 point de cette date ; Paul compte ce qu'il a gagné ensuite pour JULES (+1 420) et Landaluce pour DOC (+204) ; les duels suivent l'appartenance à la date du match. Totaux finaux : JULES +935, DOC +88, CHAN +15, PAT +5 ; le classement ne change pas."],
   };
 
   const drawHistory = (order) => {
@@ -2419,9 +2419,9 @@ dash.calc('hist_departures', {
   // Mercato 2026–27 (draft of 28–29 November 2026, as reported by Patrick). Static summary: no data file involved.
   const MERCATO = {
     teams: [ // draft order: reverse of the final standings published when the draft took place
-      { team: 'JULES', rank: 5, dropped: ['Humbert', 'Dimitrov'], keep: ['Djokovic', 'Musetti', 'Tiafoe', 'Bublik'] },
+      { team: 'JULES', rank: 5, dropped: ['Paul', 'Dimitrov'], keep: ['Djokovic', 'Musetti', 'Tiafoe', 'Bublik'] },
       { team: 'PAT', rank: 4, dropped: ['Ruud', 'Blanch'], keep: ['Shelton', 'De Minaur', 'Tien', 'Blockx'] },
-      { team: 'DOC', rank: 2, dropped: ['Budkov Kjaer'], keep: ['Zverev', 'Cobolli', 'Fritz', 'Kouame', 'Bernet'] },
+      { team: 'DOC', rank: 2, dropped: ['Budkov Kjaer'], keep: ['Zverev', 'Cobolli', 'Fritz', 'Kouame', 'Landaluce'] },
       { team: 'CHAN', rank: 3, dropped: ['Prizmic'], keep: ['Alcaraz', 'Medvedev', 'Mensik', 'Michelsen', 'Rune'] },
     ],
     picks: [
@@ -2435,7 +2435,7 @@ dash.calc('hist_departures', {
     chef: ['Lehecka', 'Draper', 'Jodar', 'Fonseca', 'Fils', 'Rublev'],
     pool: [
       ['Lehecka', 'libéré par CHEF (rang ATP 14)'], ['Draper', 'libéré par CHEF, blessé une grande partie de 2026'],
-      ['Ruud', 'lâché par PAT'], ['Blanch', 'lâché par PAT'], ['Humbert', 'lâché par JULES'], ['Dimitrov', 'lâché par JULES'],
+      ['Ruud', 'lâché par PAT'], ['Blanch', 'lâché par PAT'], ['Paul', 'lâché par JULES (venu de CHAN en juin)'], ['Dimitrov', 'lâché par JULES'],
       ['Prizmic', 'lâché par CHAN'], ['Budkov Kjaer', 'lâché par DOC'],
     ],
   };
@@ -2448,7 +2448,7 @@ dash.calc('hist_departures', {
       "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
       "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
     ].map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
-    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. La correction du 30 novembre (Prizmic à la place de Paul chez CHAN depuis le 8 juin) inverse ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
+    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. Les corrections du 30 novembre (à partir des 8 et 9 juin : Prizmic à la place de Paul chez CHAN, Paul à la place de Humbert chez JULES, Landaluce à la place de Bernet chez DOC) inversent ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
     const tag = (team) => TR.teamTag(team, order);
     const cell = (node, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; if (typeof node === 'string') td.textContent = node; else td.append(node); return td; };
     $('mercato-picks').querySelector('tbody').replaceChildren(...MERCATO.picks.map((p) => {

@@ -1,0 +1,20 @@
+{
+ "release": "2026-11-23-w40-r4",
+ "base": "2026-11-23-w40-r3",
+ "reason": "Patrick 30 Nov 2026: JULES Humbert->Paul and DOC Bernet->Landaluce from 9 June 2026 (week 16)",
+ "final_totals": {
+  "CHEF": 19334,
+  "DOC": 18239,
+  "CHAN": 17780,
+  "PAT": 14618,
+  "JULES": 12847
+ },
+ "sha256": {
+  "hebdo": "558f8abf2dcebb309bd91ce503fa774bf765ca80a332f1b6403a2340dfce6dc8",
+  "joueurs": "862b4c865220b70aab628060b5dddb579c495095e64b36d3dda134632047246f",
+  "players": "f1c31888f80e570262bb7d96ef942fd4bf2549ab5e666f77aae7512fa3649f41",
+  "matches": "7098956fc4943fc8593defe798dfb1654c7139ecedc1bb49d79732fe99fe5f42",
+  "calendar": "a5b40cae611cf05229e6b7b572c035e7f19ec081a881804c64b611cdc7c9ba1a",
+  "team_colors": "3ee69192269cf441b532cbeb47432effae3f202e1d02707ede686718ab315ca7"
+ }
+}

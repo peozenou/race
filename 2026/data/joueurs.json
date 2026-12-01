@@ -4185,109 +4185,109 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 17,
-"race": 835
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 18,
-"race": 1025
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 19,
-"race": 1175
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 20,
-"race": 1175
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 21,
-"race": 1175
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 22,
-"race": 1175
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 23,
-"race": 1175
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 24,
-"race": 1210
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 25,
-"race": 1210
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 26,
-"race": 1220
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 27,
-"race": 1220
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 28,
-"race": 1270
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 29,
-"race": 1270
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 30,
-"race": 1220
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 31,
-"race": 1220
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 32,
-"race": 1220
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 33,
-"race": 1270
+"race": 820
 },
 {
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 34,
-"race": 1270
+"race": 820
 },
 {
 "team": "CHEF",
@@ -5691,31 +5691,31 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 30,
-"race": 80
+"race": 0
 },
 {
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 31,
-"race": 80
+"race": 0
 },
 {
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 32,
-"race": 80
+"race": 0
 },
 {
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 33,
-"race": 102
+"race": 0
 },
 {
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 34,
-"race": 102
+"race": 0
 },
 {
 "team": "PAT",
@@ -6195,7 +6195,7 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 35,
-"race": 131
+"race": 0
 },
 {
 "team": "CHAN",
@@ -6297,7 +6297,7 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 35,
-"race": 1270
+"race": 820
 },
 {
 "team": "JULES",
@@ -6381,7 +6381,7 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 36,
-"race": 131
+"race": 0
 },
 {
 "team": "CHAN",
@@ -6483,7 +6483,7 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 36,
-"race": 1270
+"race": 820
 },
 {
 "team": "JULES",
@@ -6699,7 +6699,7 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 37,
-"race": 131
+"race": 0
 },
 {
 "team": "CHAN",
@@ -6801,7 +6801,7 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 37,
-"race": 1280
+"race": 820
 },
 {
 "team": "JULES",
@@ -6891,7 +6891,7 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 38,
-"race": 131
+"race": 0
 },
 {
 "team": "CHAN",
@@ -6993,7 +6993,7 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 38,
-"race": 1320
+"race": 820
 },
 {
 "team": "JULES",
@@ -7083,7 +7083,7 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 39,
-"race": 131
+"race": 0
 },
 {
 "team": "CHAN",
@@ -7185,7 +7185,7 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 39,
-"race": 1320
+"race": 820
 },
 {
 "team": "JULES",
@@ -7275,7 +7275,157 @@
 "team": "DOC",
 "player": "Bernet Henry",
 "week": 40,
-"race": 131
+"race": 0
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 16,
+"race": 0
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 17,
+"race": 50
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 18,
+"race": 50
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 19,
+"race": 60
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 20,
+"race": 60
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 21,
+"race": 60
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 22,
+"race": 60
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 23,
+"race": 60
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 24,
+"race": 70
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 25,
+"race": 70
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 26,
+"race": 120
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 27,
+"race": 120
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 28,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 29,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 30,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 31,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 32,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 33,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 34,
+"race": 130
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 35,
+"race": 198
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 36,
+"race": 198
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 37,
+"race": 206
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 38,
+"race": 204
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 39,
+"race": 204
+},
+{
+"team": "DOC",
+"player": "Landaluce Martin",
+"week": 40,
+"race": 204
 },
 {
 "team": "CHAN",
@@ -7527,7 +7677,157 @@
 "team": "JULES",
 "player": "Humbert Ugo",
 "week": 40,
-"race": 1320
+"race": 820
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 16,
+"race": 0
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 17,
+"race": 0
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 18,
+"race": 330
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 19,
+"race": 340
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 20,
+"race": 340
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 21,
+"race": 430
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 22,
+"race": 430
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 23,
+"race": 430
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 24,
+"race": 440
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 25,
+"race": 440
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 26,
+"race": 530
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 27,
+"race": 680
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 28,
+"race": 730
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 29,
+"race": 730
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 30,
+"race": 880
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 31,
+"race": 880
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 32,
+"race": 880
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 33,
+"race": 880
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 34,
+"race": 880
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 35,
+"race": 1080
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 36,
+"race": 1170
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 37,
+"race": 1230
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 38,
+"race": 1420
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 39,
+"race": 1420
+},
+{
+"team": "JULES",
+"player": "Paul Tommy (JULES)",
+"week": 40,
+"race": 1420
 },
 {
 "team": "JULES",
