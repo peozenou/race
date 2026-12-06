@@ -17,6 +17,14 @@
 },
 {
 "kind": "lâché",
+"team": "JULES",
+"player": "Paul Tommy",
+"n": null,
+"round": null,
+"note": ""
+},
+{
+"kind": "lâché",
 "team": "PAT",
 "player": "Ruud Casper",
 "n": null,
@@ -33,16 +41,16 @@
 },
 {
 "kind": "lâché",
-"team": "DOC",
-"player": "Budkov Kjaer Nicolai",
+"team": "CHAN",
+"player": "Prizmic Dino",
 "n": null,
 "round": null,
 "note": ""
 },
 {
 "kind": "lâché",
-"team": "CHAN",
-"player": "Prizmic Dino",
+"team": "DOC",
+"player": "Budkov Kjaer Nicolai",
 "n": null,
 "round": null,
 "note": ""
@@ -113,7 +121,7 @@
 },
 {
 "kind": "choix",
-"team": "DOC",
+"team": "CHAN",
 "player": "Fonseca Joao",
 "n": 3,
 "round": 1,
@@ -121,7 +129,7 @@
 },
 {
 "kind": "choix",
-"team": "CHAN",
+"team": "DOC",
 "player": "Fils Arthur",
 "n": 4,
 "round": 1,
@@ -130,17 +138,25 @@
 {
 "kind": "choix",
 "team": "JULES",
-"player": "Rublev Andrey",
+"player": "Auger Aliassime Felix",
 "n": 5,
+"round": 2,
+"note": "sans équipe en 2026"
+},
+{
+"kind": "choix",
+"team": "PAT",
+"player": "Lehecka Jiri",
+"n": 6,
 "round": 2,
 "note": "libéré par CHEF"
 },
 {
 "kind": "choix",
-"team": "PAT",
-"player": "Gea Arthur",
-"n": 6,
-"round": 2,
+"team": "JULES",
+"player": "Nakashima Brandon",
+"n": 7,
+"round": 3,
 "note": "sans équipe en 2026"
 }
 ]

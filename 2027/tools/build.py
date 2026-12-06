@@ -27,7 +27,7 @@ def main() -> None:
     fragment = (ROOT / "source" / "dashboard.html").read_text(encoding="utf-8")
     version = data_version()
     title = "THE RACE 2027 — Équipes et mercato"
-    desc = "Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs."
+    desc = "Avant-saison 2027 : les quatre équipes après le mercato 2026–27 (refait le 6 décembre), le draft choix par choix et le niveau des 24 joueurs."
     preview = (ROOT / "preview.png").exists()
     og_image = (
         f'  <meta property="og:image" content="{SITE_URL}preview.png?v={version}">\n'

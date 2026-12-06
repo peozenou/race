@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="data-version" content="d53df67309dd">
+  <meta name="data-version" content="fc0ebba0a573">
   <title>THE RACE 2027 — Équipes et mercato</title>
-  <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.">
+  <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato 2026–27 (refait le 6 décembre), le draft choix par choix et le niveau des 24 joueurs.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="THE RACE 2027 — Équipes et mercato">
-  <meta property="og:description" content="Avant-saison 2027 : les quatre équipes après le mercato de novembre 2026, le draft choix par choix et le niveau des 24 joueurs.">
+  <meta property="og:description" content="Avant-saison 2027 : les quatre équipes après le mercato 2026–27 (refait le 6 décembre), le draft choix par choix et le niveau des 24 joueurs.">
   <meta property="og:url" content="https://peozenou.github.io/race/2027/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23c8d94a'/%3E%3Cpath d='M10 22c14 6 30 6 44 0M10 42c14-6 30-6 44 0' stroke='%23fff' stroke-width='4' fill='none'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
-  <link rel="stylesheet" href="assets/theme.css?v=d53df67309dd">
+  <link rel="stylesheet" href="assets/theme.css?v=fc0ebba0a573">
   <script src="assets/d3.min.js"></script>
-  <script src="assets/runtime.js?v=d53df67309dd"></script>
+  <script src="assets/runtime.js?v=fc0ebba0a573"></script>
 </head>
 <body>
 <main class="site">
@@ -284,7 +284,7 @@
 
     <div class="tr-card">
       <h2>Le draft, choix par choix</h2>
-      <p class="tr-note">Ordre inverse du classement publié le jour du draft. Âge, rang ATP, points Race 2026 et Elo au 23 novembre 2026.</p>
+      <p class="tr-note">Ordre inverse du classement final 2026. Âge, rang ATP, points Race 2026 et Elo au 23 novembre 2026.</p>
       <div class="tr-scroll">
         <table class="tr-table" id="draft-table">
           <thead><tr>
@@ -336,9 +336,9 @@
       <dl class="tr-dl">
         <dt>Rang ATP</dt><dd>Tennis Explorer, classement du 23 novembre 2026.</dd>
         <dt>Points Race 2026</dt><dd>Tennis Explorer, Race du 23 novembre 2026 (fin de saison), telle que retenue pour le bilan final de THE RACE 2026.</dd>
-        <dt>Bilan 2026 et titres</dt><dd>Matchs Tennis Abstract de la saison 2026, tous niveaux (qualifications, Challengers et Coupe Davis compris), forfaits exclus.</dd>
+        <dt>Bilan 2026 et titres</dt><dd>Matchs Tennis Abstract de la saison 2026, tous niveaux (qualifications, Challengers et Coupe Davis compris), forfaits exclus. Auger-Aliassime et Nakashima, sans équipe en 2026 : liste des matchs Tennis Explorer jusqu'au 23 novembre, mêmes règles, exhibitions exclues.</dd>
         <dt>Elo et yElo</dt><dd>Rapports Elo et yElo de Tennis Abstract datés du 23 novembre 2026.</dd>
-        <dt>Mercato</dt><dd>Draft des 28 et 29 novembre 2026, tel que communiqué par Patrick.</dd>
+        <dt>Mercato</dt><dd>Draft refait le 6 décembre 2026 (il remplace celui des 28 et 29 novembre), tel que communiqué par Patrick.</dd>
       </dl>
       <p class="tr-note">Ce tableau de bord d'avant-saison sera complété par le classement et les duels dès la première mise à jour de 2027.</p>
     </div>
@@ -541,16 +541,16 @@
 
   const drawMercato = (D) => {
     const P = (n) => D.players.find((p) => p.player === n);
-    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Les quatre autres équipes ont lâché six joueurs et en ont repêché six, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner puis pris Rublev, PAT a choisi Jodar puis Gea, DOC Fonseca et CHAN Fils. Lehecka et Draper, libérés par CHEF, n'ont pas été repris.";
+    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Le mercato a été refait le 6 décembre. Les quatre autres équipes ont lâché sept joueurs et en ont repêché sept, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner, puis pris Auger-Aliassime et Nakashima ; PAT a choisi Jodar puis Lehecka, CHAN Fonseca et DOC Fils. Draper et Rublev, libérés par CHEF, n'ont pas été repris.";
     $('mercato-rules').replaceChildren(...[
       "Chaque équipe annonce d'abord les joueurs qu'elle lâche ; elle a ensuite autant de choix que de joueurs lâchés.",
-      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix.",
+      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix ; JULES a fait seul le 3e tour.",
       "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
       "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
     ].map((t) => el('li', '', t)));
-    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. Les corrections du 30 novembre (à partir des 8 et 9 juin : Prizmic à la place de Paul chez CHAN, Paul à la place de Humbert chez JULES, Landaluce à la place de Bernet chez DOC) inversent ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
+    $('mercato-order-note').textContent = "Le draft du 6 décembre remplace celui des 28 et 29 novembre. Il a suivi le classement final corrigé le 30 novembre (DOC 2e, CHAN 3e) : JULES, PAT, CHAN, puis DOC.";
 
-    const picksOrder = ['JULES', 'PAT', 'DOC', 'CHAN'];
+    const picksOrder = ['JULES', 'PAT', 'CHAN', 'DOC'];
     const bal = [];
     $('balance-table').querySelector('tbody').replaceChildren(...picksOrder.map((team) => {
       const outs = D.draft.filter((x) => x.kind === 'lâché' && x.team === team).map((x) => P(x.player));

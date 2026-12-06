@@ -30,3 +30,13 @@ Patrick: on 9 June 2026 JULES replaced Humbert with Tommy Paul and DOC replaced 
 ## Revision (1 Dec 2026)
 
 Patrick: in the November draft JULES released Bublik, not Tommy Paul. JULES 2027: Djokovic, Musetti, Tiafoe, Paul, Sinner, Rublev; Bublik joins the free pool. The 2026 dashboard's Mercato tab was aligned.
+
+## Revision (6 Dec 2026): mercato redone
+
+Patrick: the mercato was redone on 6 December 2026 and replaces the 28–29 November draft. CHEF withdraws (releases Lehecka, Draper, Jodar, Fonseca, Fils, Rublev). Drops: JULES Bublik, Dimitrov, Paul; PAT Ruud, Blanch; CHAN Prizmic; DOC Budkov Kjaer. Order follows the corrected final standings: JULES, PAT, CHAN, DOC.
+
+Picks: 1 JULES Sinner · 2 PAT Jodar · 3 CHAN Fonseca · 4 DOC Fils · 5 JULES Auger-Aliassime · 6 PAT Lehecka · 7 JULES Nakashima.
+
+2027 rosters (Race 2026 of the six): DOC 22,142 (Zverev, Cobolli, Fritz, Kouame, Landaluce, Fils) · JULES 20,975 (Djokovic, Musetti, Tiafoe, Sinner, Auger-Aliassime, Nakashima) · PAT 18,299 (Shelton, De Minaur, Tien, Blockx, Jodar, Lehecka) · CHAN 17,050 (Alcaraz, Medvedev, Mensik, Michelsen, Rune, Fonseca). Free: Paul, Ruud, Bublik, Rublev, Draper, Prizmic, Dimitrov, Budkov Kjaer, Blanch. Gea (no longer involved) removed from the dataset.
+
+Auger-Aliassime and Nakashima were unrostered in 2026: 2026 record from their Tennis Explorer singles lists to 23 Nov (walkovers, exhibitions, UTS and Laver Cup excluded; the same rule reproduces the approved Paul 49–22 and Lehecka 40–22): FAA 37–18, 1 title (Montpellier); Nakashima 35–23. Race 2026 from TE 23 Nov (2,440 and 2,360). The 2026 dashboard's Mercato tab was aligned; root card text updated.

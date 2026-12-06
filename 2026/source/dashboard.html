@@ -2416,39 +2416,41 @@ dash.calc('hist_departures', {
   };
 
 
-  // Mercato 2026–27 (draft of 28–29 November 2026, as reported by Patrick). Static summary: no data file involved.
+  // Mercato 2026–27 (redone on 6 December 2026, replacing the draft of 28–29 November, as reported by Patrick). Static summary: no data file involved.
   const MERCATO = {
-    teams: [ // draft order: reverse of the final standings published when the draft took place
-      { team: 'JULES', rank: 5, dropped: ['Bublik', 'Dimitrov'], keep: ['Djokovic', 'Musetti', 'Tiafoe', 'Paul'] },
+    teams: [ // draft order: reverse of the final standings (after the 30 November correction)
+      { team: 'JULES', rank: 5, dropped: ['Bublik', 'Dimitrov', 'Paul'], keep: ['Djokovic', 'Musetti', 'Tiafoe'] },
       { team: 'PAT', rank: 4, dropped: ['Ruud', 'Blanch'], keep: ['Shelton', 'De Minaur', 'Tien', 'Blockx'] },
-      { team: 'DOC', rank: 2, dropped: ['Budkov Kjaer'], keep: ['Zverev', 'Cobolli', 'Fritz', 'Kouame', 'Landaluce'] },
       { team: 'CHAN', rank: 3, dropped: ['Prizmic'], keep: ['Alcaraz', 'Medvedev', 'Mensik', 'Michelsen', 'Rune'] },
+      { team: 'DOC', rank: 2, dropped: ['Budkov Kjaer'], keep: ['Zverev', 'Cobolli', 'Fritz', 'Kouame', 'Landaluce'] },
     ],
     picks: [
       { n: 1, round: 1, team: 'JULES', player: 'Sinner', age: 25, rank: 2, race: 7950, from: 'libre (sorti de CHEF le 12 octobre)' },
       { n: 2, round: 1, team: 'PAT', player: 'Jodar', age: 20, rank: 10, race: 3234, from: 'CHEF' },
-      { n: 3, round: 1, team: 'DOC', player: 'Fonseca', age: 20, rank: 46, race: 1200, from: 'CHEF' },
-      { n: 4, round: 1, team: 'CHAN', player: 'Fils', age: 22, rank: 6, race: 3825, from: 'CHEF' },
-      { n: 5, round: 2, team: 'JULES', player: 'Rublev', age: 29, rank: 23, race: 2085, from: 'CHEF' },
-      { n: 6, round: 2, team: 'PAT', player: 'Gea', age: 21, rank: 48, race: 1146, from: 'sans équipe' },
+      { n: 3, round: 1, team: 'CHAN', player: 'Fonseca', age: 20, rank: 46, race: 1200, from: 'CHEF' },
+      { n: 4, round: 1, team: 'DOC', player: 'Fils', age: 22, rank: 6, race: 3825, from: 'CHEF' },
+      { n: 5, round: 2, team: 'JULES', player: 'Auger-Aliassime', age: 26, rank: 17, race: 2440, from: 'sans équipe' },
+      { n: 6, round: 2, team: 'PAT', player: 'Lehecka', age: 25, rank: 14, race: 2540, from: 'CHEF' },
+      { n: 7, round: 3, team: 'JULES', player: 'Nakashima', age: 25, rank: 19, race: 2360, from: 'sans équipe' },
     ],
     chef: ['Lehecka', 'Draper', 'Jodar', 'Fonseca', 'Fils', 'Rublev'],
     pool: [
-      ['Lehecka', 'libéré par CHEF (rang ATP 14)'], ['Draper', 'libéré par CHEF, blessé une grande partie de 2026'],
-      ['Ruud', 'lâché par PAT'], ['Blanch', 'lâché par PAT'], ['Bublik', 'lâché par JULES'], ['Dimitrov', 'lâché par JULES'],
+      ['Rublev', 'libéré par CHEF (rang ATP 23)'], ['Draper', 'libéré par CHEF, blessé une grande partie de 2026'],
+      ['Paul', 'lâché par JULES'], ['Bublik', 'lâché par JULES'], ['Dimitrov', 'lâché par JULES'],
+      ['Ruud', 'lâché par PAT'], ['Blanch', 'lâché par PAT'],
       ['Prizmic', 'lâché par CHAN'], ['Budkov Kjaer', 'lâché par DOC'],
     ],
   };
 
   const drawMercato = (order) => {
-    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Les quatre autres équipes ont lâché six joueurs et en ont repêché six, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner, PAT a pris Jodar puis Gea, DOC Fonseca et CHAN Fils.";
+    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Le mercato a été refait le 6 décembre : les quatre autres équipes ont lâché sept joueurs et en ont repêché sept, en commençant par la dernière du classement. JULES a ouvert le draft avec Sinner, puis pris Auger-Aliassime et Nakashima ; PAT a pris Jodar puis Lehecka, CHAN Fonseca et DOC Fils.";
     $('mercato-rules').replaceChildren(...[
       "Chaque équipe annonce d'abord les joueurs qu'elle lâche ; elle a ensuite autant de choix que de joueurs lâchés.",
-      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix.",
+      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix ; JULES a fait seul le 3e tour.",
       "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
       "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
     ].map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
-    $('mercato-order-note').textContent = "Le draft (28 et 29 novembre) a suivi le classement publié à ce moment-là, où CHAN était 2e et DOC 3e. Les corrections du 30 novembre (à partir des 8 et 9 juin : Prizmic à la place de Paul chez CHAN, Paul à la place de Humbert chez JULES, Landaluce à la place de Bernet chez DOC) inversent ces deux places sans changer les choix : DOC a pris Fonseca alors que Fils était encore libre, puis CHAN a pris Fils.";
+    $('mercato-order-note').textContent = "Le draft du 6 décembre remplace celui des 28 et 29 novembre. Il a suivi le classement final corrigé le 30 novembre (DOC 2e, CHAN 3e) : JULES, PAT, CHAN, puis DOC.";
     const tag = (team) => TR.teamTag(team, order);
     const cell = (node, cls) => { const td = document.createElement('td'); if (cls) td.className = cls; if (typeof node === 'string') td.textContent = node; else td.append(node); return td; };
     $('mercato-picks').querySelector('tbody').replaceChildren(...MERCATO.picks.map((p) => {
