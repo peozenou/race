@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="data-version" content="fc0ebba0a573">
+  <meta name="data-version" content="5156ebdbff0c">
   <title>THE RACE 2027 — Équipes et mercato</title>
   <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato 2026–27 (refait le 6 décembre), le draft choix par choix et le niveau des 24 joueurs.">
   <meta property="og:type" content="website">
@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
-  <link rel="stylesheet" href="assets/theme.css?v=fc0ebba0a573">
+  <link rel="stylesheet" href="assets/theme.css?v=5156ebdbff0c">
   <script src="assets/d3.min.js"></script>
-  <script src="assets/runtime.js?v=fc0ebba0a573"></script>
+  <script src="assets/runtime.js?v=5156ebdbff0c"></script>
 </head>
 <body>
 <main class="site">
@@ -252,14 +252,6 @@
   </section>
 
   <section class="tr-page" id="mercato" role="tabpanel" aria-labelledby="tab-mercato" hidden>
-    <div class="tr-card tr-prose">
-      <h2>Mercato 2026–27</h2>
-      <p class="tr-take" id="mercato-take"></p>
-      <h3>Les règles</h3>
-      <ul id="mercato-rules"></ul>
-      <p class="tr-note" id="mercato-order-note"></p>
-    </div>
-
     <div class="tr-card" id="balance-card">
       <h2>Bilan du mercato par équipe</h2>
       <p class="tr-note">Effectif de fin de saison 2026 comparé à l'effectif 2027 : points Race 2026 et Elo moyen des six joueurs. Les points Race sont ceux gagnés sur le circuit en 2026, pas les points crédités dans la ligue.</p>
@@ -541,15 +533,6 @@
 
   const drawMercato = (D) => {
     const P = (n) => D.players.find((p) => p.player === n);
-    $('mercato-take').textContent = "La fenêtre de transferts s'est ouverte après les Finales ATP. Vainqueur de l'édition 2026, CHEF quitte la ligue et libère ses six joueurs ; Sinner, sorti de CHEF en octobre, était déjà libre. Le mercato a été refait le 6 décembre. Les quatre autres équipes ont lâché sept joueurs et en ont repêché sept, en commençant par la dernière du classement : JULES a ouvert le draft avec Sinner, puis pris Auger-Aliassime et Nakashima ; PAT a choisi Jodar puis Lehecka, CHAN Fonseca et DOC Fils. Draper et Rublev, libérés par CHEF, n'ont pas été repris.";
-    $('mercato-rules').replaceChildren(...[
-      "Chaque équipe annonce d'abord les joueurs qu'elle lâche ; elle a ensuite autant de choix que de joueurs lâchés.",
-      "Les choix suivent l'ordre inverse du classement final : la dernière équipe choisit la première. Au 2e tour, seules JULES et PAT avaient encore un choix ; JULES a fait seul le 3e tour.",
-      "Peuvent être choisis les joueurs lâchés et tous les joueurs sans équipe.",
-      "La règle du top 10 (au plus un joueur du top 10 par équipe) ne valait que pour la composition des premières équipes ; elle ne s'applique plus.",
-    ].map((t) => el('li', '', t)));
-    $('mercato-order-note').textContent = "Le draft du 6 décembre remplace celui des 28 et 29 novembre. Il a suivi le classement final corrigé le 30 novembre (DOC 2e, CHAN 3e) : JULES, PAT, CHAN, puis DOC.";
-
     const picksOrder = ['JULES', 'PAT', 'CHAN', 'DOC'];
     const bal = [];
     $('balance-table').querySelector('tbody').replaceChildren(...picksOrder.map((team) => {
