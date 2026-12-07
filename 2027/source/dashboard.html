@@ -376,7 +376,7 @@
       const card = el('div', 'tr-card tr-team'); card.style.borderTopColor = D.color(t.team);
       const top = el('div', 'tr-team-top'); top.append(el('span', 'tr-team-name', t.team), el('span', '', `${ord(t.rank_2026)} en 2026 · ${fmt(t.total_2026)} pts`));
       const k = el('div', 'tr-kpi3');
-      [[fmt(sum(r, 'race_2026')), 'Race 2026 des six'], [fmt(avg(r, 'elo')), 'Elo moyen'], [nf1.format(avg(r, 'age')), 'âge moyen']].forEach(([v, l]) => { const d = el('div'); d.append(el('b', '', v), el('span', '', l)); k.append(d); });
+      [[fmt(sum(r, 'race_2026')), 'Race 2026'], [fmt(avg(r, 'elo')), 'Elo moyen'], [nf1.format(avg(r, 'age')), 'âge moyen']].forEach(([v, l]) => { const d = el('div'); d.append(el('b', '', v), el('span', '', l)); k.append(d); });
       const ul = el('ul', 'tr-roster27');
       r.forEach((p) => {
         const li = el('li'); const n = el('span', '', p.short);
@@ -397,7 +397,7 @@
     const data = D.teams.map((t) => ({ team: t.team, players: roster(D, t.team) })).map((d) => ({ ...d, total: sum(d.players, 'race_2026') })).sort((a, b) => b.total - a.total);
     const H = top + data.length * (rowH + 10) + 22;
     const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.total) * 1.02]).range([left, W - right]);
-    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Points Race 2026 des six joueurs de chaque équipe');
+    const svg = d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', 'Points Race 2026 des joueurs de chaque équipe');
     svg.append('g').attr('class', 'tr-axis').attr('transform', `translate(0,${H - 20})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 110))).tickFormat((v) => nf.format(v)).tickSizeOuter(0));
     data.forEach((d, i) => {
       const y = top + i * (rowH + 10);
