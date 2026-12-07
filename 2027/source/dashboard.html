@@ -272,7 +272,7 @@
     </div>
 
     <div class="tr-card">
-      <h2>Libres après le draft</h2>
+      <h2>Libres après la draft</h2>
       <p class="tr-note">Joueurs lâchés par leur équipe ou libérés par le retrait de CHEF, que personne n'a repêchés. Ils pourront être recrutés lors d'une prochaine fenêtre de transferts.</p>
       <div class="tr-scroll">
         <table class="tr-table" id="pool-table">
@@ -485,7 +485,7 @@
       b.addEventListener('click', () => { filter = o; drawTable(D); });
       return b;
     }));
-    $('players-card').querySelector('h2').textContent = filter === 'libre' ? 'Libres après le draft' : filter === 'All' ? 'Les 24 joueurs de la saison 2027' : `Les six joueurs de ${filter}`;
+    $('players-card').querySelector('h2').textContent = filter === 'libre' ? 'Libres après la draft' : filter === 'All' ? 'Les 24 joueurs de la saison 2027' : `Les six joueurs de ${filter}`;
     const head = $('player-table').querySelector('thead tr');
     head.replaceChildren(...COLS.map(([k, label, cls]) => {
       const th = el('th', cls); const b = el('button', '', label); b.type = 'button';

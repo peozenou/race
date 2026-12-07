@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="data-version" content="014dc41bffff">
+  <meta name="data-version" content="20a34f5f199d">
   <title>THE RACE 2027 — Équipes et mercato</title>
   <meta name="description" content="Avant-saison 2027 : les quatre équipes après le mercato 2026–27 (refait le 6 décembre), le draft choix par choix et le niveau des 24 joueurs.">
   <meta property="og:type" content="website">
@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
-  <link rel="stylesheet" href="assets/theme.css?v=014dc41bffff">
+  <link rel="stylesheet" href="assets/theme.css?v=20a34f5f199d">
   <script src="assets/d3.min.js"></script>
-  <script src="assets/runtime.js?v=014dc41bffff"></script>
+  <script src="assets/runtime.js?v=20a34f5f199d"></script>
 </head>
 <body>
 <main class="site">
@@ -296,7 +296,7 @@
     </div>
 
     <div class="tr-card">
-      <h2>Libres après le draft</h2>
+      <h2>Libres après la draft</h2>
       <p class="tr-note">Joueurs lâchés par leur équipe ou libérés par le retrait de CHEF, que personne n'a repêchés. Ils pourront être recrutés lors d'une prochaine fenêtre de transferts.</p>
       <div class="tr-scroll">
         <table class="tr-table" id="pool-table">
@@ -509,7 +509,7 @@
       b.addEventListener('click', () => { filter = o; drawTable(D); });
       return b;
     }));
-    $('players-card').querySelector('h2').textContent = filter === 'libre' ? 'Libres après le draft' : filter === 'All' ? 'Les 24 joueurs de la saison 2027' : `Les six joueurs de ${filter}`;
+    $('players-card').querySelector('h2').textContent = filter === 'libre' ? 'Libres après la draft' : filter === 'All' ? 'Les 24 joueurs de la saison 2027' : `Les six joueurs de ${filter}`;
     const head = $('player-table').querySelector('thead tr');
     head.replaceChildren(...COLS.map(([k, label, cls]) => {
       const th = el('th', cls); const b = el('button', '', label); b.type = 'button';
