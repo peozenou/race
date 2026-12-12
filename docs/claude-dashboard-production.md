@@ -33,7 +33,7 @@ Keep this wording and these presentation choices in every weekly build. They are
 |---|---|
 | Header title and page `<title>` | `THE RACE 2026 — Bilan <n>e semaine` (week from HEBDO; the page title is set in `build.py`) |
 | Header summary | « Après la semaine <n> (<date>), <1st> est devant avec <total> points, suivi de <2nd>. Meilleure progression de la semaine : <team> (+<gain>), notamment grâce à <player> (+<gain>). » The player is the best-progressing team's lineup line with the largest credited JOUEURS gain that week; ties are all named. |
-| Header source line | « Sources : Tennis Abstract et Tennis Explorer », linking to https://www.tennisabstract.com/ and https://www.tennisexplorer.com/ |
+| Header source line | « Sources : Tennis Abstract et Tennis Explorer », linking to https://www.tennisabstract.com/ and https://www.tennisexplorer.com/ , for releases built on Tennis Explorer snapshots. From the first release built on the new ranking sources: « Sources : Tennis Abstract et ATP Tour », linking to https://www.tennisabstract.com/ and https://www.atptour.com/ |
 | Joueurs tab summary | « <player> (<team>) compte le plus de points Race (<pts>) ; <player> (<team>) a le meilleur rendement, avec <n> points par tournoi. » |
 | Team composition card | Title « Contributions par équipe »; note « Points Race de chaque joueur à la dernière mise à jour, total cumulé par équipe ; le détail par joueur s’obtient en passant dessus. » |
 | Players table | First column « Rang »: place among the 30 lineup lines by credited Race points, with ▲/▼ and places moved since the previous week, or = when unchanged |

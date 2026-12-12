@@ -8,7 +8,10 @@ things THE RACE took from it, at no cost:
 | ATP Race points (the scoring core) | atptour.com Race to Turin page | saved by hand each Monday, parsed by `atp_race_saved.py` |
 | ATP ranking (rank, points) | BALLDONTLIE free tier | `balldontlie_rankings.py`, free key, 5 calls a minute |
 
-Nothing here is wired into `make_2027_data.py`, the runner or any sheet yet.
+The weekly process now points here: see
+[ranking sources](../../skills/update-the-race/references/rankings-sources.md)
+and [the weekly workflow](../../docs/weekly-workflow.md). No Sheet or runner
+code has changed; the runner keeps its legacy te_* field names.
 `make_te_shape.py` writes the same `{"atp": ..., "race": ...}` shape as
 `inputs/te_YYYYMMDD.json`, so the switch later can be a file name.
 

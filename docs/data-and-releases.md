@@ -8,7 +8,9 @@ The dashboard uses the existing six-file JSON data store in `2026/data/`. Google
 |---|---|---|
 | Tennis Abstract displayed Serve/Return | Player match statistics | Displayed blanks remain blank; hidden raw data must not fill them |
 | Tennis Abstract complete Elo/yElo reports | Published rating snapshots | Keep separate publication dates, complete tables and historical pairs |
-| Tennis Explorer | Race/ATP ranking snapshots | Verify actual publication, table/page coverage and unique identities |
+| ATP Tour (pages saved by Patrick) | Race ranking snapshots from 2027 | Verify publication Monday, saved-page hashes, range coverage and unique identities |
+| BALLDONTLIE free tier | ATP ranking snapshots from 2027 | Verify ranking date, raw response hashes, coverage and unique identities |
+| Tennis Explorer (closed 16 Dec 2026) | Race/ATP ranking snapshots through 2026 | Legacy frozen evidence only |
 | Approved league rules and transfer records | Fantasy points and retained credits | Preserve versioned rules, scoped exceptions, offsets and frozen history |
 | Cleared workbook readback | Exported operational results | Bind public output to the same reviewed inputs and cutoff |
 
@@ -20,7 +22,7 @@ Race points can legitimately decrease in a published ranking. Investigate anomal
 |---|---|---|
 | `hebdo.json` | Team × competition week: `week`, `date`, `team`, `race`, `duels`, `total` | Cleared HEBDO effective history, including the established week-0 baseline |
 | `joueurs.json` | Player/contribution × week: `team`, `player`, `week`, `race` | Cleared JOUEURS history plus approved outgoing/incoming contribution mappings |
-| `players.json` | Active and retained outgoing player summaries | Approved player/summary values, selected TE/Elo snapshots and transfer metadata |
+| `players.json` | Active and retained outgoing player summaries | Approved player/summary values, selected ranking/Elo snapshots and transfer metadata |
 | `matches.json` | Player perspective on a match | Approved current-season player inputs and documented perspective/contest mapping |
 | `calendar.json` | Event schedule | Existing approved calendar unless an event update is separately in scope |
 | `team_colors.json` | Team palette: `team`, `color` | Existing approved five-team palette |
@@ -35,7 +37,7 @@ The match schema includes `mid`, `player`, `short`, `team`, `event_date`, `event
 
 There are 30 active selections, six per team. Historical public datasets may contain more players or current-week contribution rows because outgoing earned credit is retained. A transfer does not authorize deletion of the outgoing player's matches, points or history. The current edition retains both Sinner/Lehecka and Engel/Blockx lineage; resolve its actual published membership from the approved registry/ledger, while the dashboard shows 30 lineup lines. Do not enforce a blanket 30-row limit on public files.
 
-Maintain an explicit source-to-export identity and transfer mapping. Display names and labels such as “entered” or “left” are not a substitute for the approved ledger. Distinguish a player's raw TE points, outgoing credit kept by a team, incoming gains after entry and a deliberately held incoming contribution. An unknown entry baseline is not an observed zero. Keep the baseline unresolved and guard the dependent gains until verified.
+Maintain an explicit source-to-export identity and transfer mapping. Display names and labels such as “entered” or “left” are not a substitute for the approved ledger. Distinguish a player's raw Race points, outgoing credit kept by a team, incoming gains after entry and a deliberately held incoming contribution. An unknown entry baseline is not an observed zero. Keep the baseline unresolved and guard the dependent gains until verified.
 
 Preserve frozen history when a slot changes identity. Do not recast an outgoing player's historical points as the incoming player's past performance. If a compatibility view uses slot history, document that lineage in private release evidence and preserve the established public representation deliberately.
 
@@ -46,7 +48,7 @@ The dashboard keeps six posts per team by showing an in-season replacement as on
 - **Pairing rule.** Exactly one outgoing and one incoming player of the same team share the same `transfer_date`. Their `short` labels end in ` (sorti)` and ` (entré)`. Any other combination (two out and one in, for instance) is shown as separate player lines.
 - **Values.** The line's Race points, share, gains and post history add both players' credited JOUEURS contributions, and its duel points add both players' `duel_pts`. Record, titles, ranks and Elo are the incoming player's. The detail view switches between the two players' seasons. Tournament bubbles stay one per player.
 - **Colours.** The outgoing player's part keeps the team colour from `team_colors.json`. The incoming player's part uses a darker shade of it, the team colour darkened one step (CHEF `#93c47d` becomes `#678958`). This applies to the team composition bar (one segment split in two, with a legend and per-player tooltip), the post chart in the detail (stacked bands), and the detail's player buttons and surface bars. No colour is added to `team_colors.json`.
-- **Held incoming contribution.** While the incoming player's credited JOUEURS value is 0 under an unresolved entry baseline, the line shows his part as pending. It shows no gains and gives his darker segment no width, and notes that his raw TE Race points are not yet counted. The display switches off by itself once a cleared release credits him.
+- **Held incoming contribution.** While the incoming player's credited JOUEURS value is 0 under an unresolved entry baseline, the line shows his part as pending. It shows no gains and gives his darker segment no width, and notes that his raw Race points are not yet counted. The display switches off by itself once a cleared release credits him.
 
 **Phase-3 export contract:** keep both player records, the ` (sorti)` / ` (entré)` labels and one shared `transfer_date` for the pair. Keep both players' JOUEURS rows. No schema change is involved.
 
@@ -62,7 +64,7 @@ Preserve nulls and their source reasons in release evidence. Do not turn a faile
 
 Prefer approved effective summary cells to a fresh calculation. When recomputation is needed, document eligibility, classification and denominators. Do not average displayed percentages to create a count-weighted rate without actual counts. Keep walkover/retirement handling, main-tour definitions, title/final criteria, surfaces, duel rules and transfer boundaries consistent with the cleared workbook. Missing opportunities yield an unavailable rate, not an invented percentage.
 
-Reconcile each team's Race, Duels and any explicit adjustment to Total. An adjustment already included in Race must not be added again. Do not expect unadjusted current-player TE sums to equal a team total when retained transfer credit or approved offsets apply.
+Reconcile each team's Race, Duels and any explicit adjustment to Total. An adjustment already included in Race must not be added again. Do not expect unadjusted current-player Race sums to equal a team total when retained transfer credit or approved offsets apply.
 
 ## Candidate sealing and phase-3 release
 

@@ -13,6 +13,6 @@ For a prepared weekend packet, use its capture-worklist.json and incomplete read
 
 Persist source identities, actual observations and a season/week readiness digest. When READY and no weekly Start has been approved or notified, emit one weekly readiness notification asking Patrick to approve Start under the versioned bounded write profile. Record notification idempotency. Delivery or a preselected button is not approval. Source changes update evidence without repeated readiness prompts.
 
-Sunday readiness means safe to begin provisional acquisition. Monday cutoff and actual dated TE publication remain separate run dependencies. After explicit Start, later scheduled slots resume that same run as authorized sources become ready; do not ask for another Start. Stop at a defined source block and report truthful state, not fabricated completion.
+Sunday readiness means safe to begin provisional acquisition. Monday cutoff and the actual dated Monday rankings (ATP Race pages saved by Patrick, BALLDONTLIE ranking) remain separate run dependencies. After explicit Start, later scheduled slots resume that same run as authorized sources become ready; do not ask for another Start. Stop at a defined source block and report truthful state, not fabricated completion.
 
 Read [notification pilot acceptance](../update-the-race/references/notification-pilot.md) and [weekly independent lanes](../update-the-race/references/independent-lanes.md). Source availability is not release approval; refresh a changed pending request without emitting a second weekly push.

@@ -8,9 +8,9 @@ Verify raw SHA-256, identity/URL, schema, actual publication/capture/event dates
 
 TA requires complete selected-roster coverage, paired All Results Serve/Return views, grounded filters/URL/table structure and evidenced empty seasons. Compare typed B:X values, original blanks, order and complete row sets. Hidden data never fills visible blanks. Breakpoint fractions remain text, percentages numeric fractions and duration units follow the workbook. Retain completed retirements/walkovers with blank statistics; withhold unfinished/postcutoff records and reconcile completion independently of event-start dates.
 
-Elo requires both entire published reports, with separate schemas/dates, year-month text, blanks/types/order and missing/extra/duplicate checks. Preserve full dated history. TE requires actual pagination/table selectors, publication and uniquely resolved Race/ATP rank/points joins including required tails. Missing is not zero. Temporal differences between a midweek LIVE table and frozen publication need reconciliation, not automatic error classification.
+Elo requires both entire published reports, with separate schemas/dates, year-month text, blanks/types/order and missing/extra/duplicate checks. Preserve full dated history. Rankings require the saved ATP Race page hashes and range continuity, the raw BALLDONTLIE responses with their ranking date, both publication dates and uniquely resolved Race/ATP rank/points joins including required tails (legacy TE snapshots keep their own pagination evidence). Missing is not zero. Temporal differences between a midweek LIVE table and frozen publication need reconciliation, not automatic error classification.
 
-The installed audit_display.py helper may compare capture ZIPs with native Sheet cells beginning at A1. Inspect its actual season/interface limits first. It is not a certificate for cutoff, Elo, TE, history/style preservation or other seasons.
+The installed audit_display.py helper may compare capture ZIPs with native Sheet cells beginning at A1. Inspect its actual season/interface limits first. It is not a certificate for cutoff, Elo, rankings, history/style preservation or other seasons.
 
 ## Internal workbook and release preservation
 

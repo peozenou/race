@@ -15,7 +15,7 @@ Patrick approved this design on **10 November 2026**. New weekly runs have four 
 | 3. Release and hand over | GPT | Six-file data commit, remote readback and Claude handoff | 10% |
 | 4. Publish and verify | Claude | Successful deployment, matching served data/version and browser checks | 25% |
 
-The two routine decisions are **Start under the approved write profile** and **Approve this exact release**. Routine in-profile TA, TE and summary writes do not each require another permission request. A new roster/rule/history change or other out-of-profile exception still needs a specific decision. Patrick currently invokes Claude explicitly with the prepared handoff; automatic cross-assistant dispatch is not implemented.
+The two routine decisions are **Start under the approved write profile** and **Approve this exact release**. Routine in-profile TA, rankings and summary writes do not each require another permission request. A new roster/rule/history change or other out-of-profile exception still needs a specific decision. Patrick currently invokes Claude explicitly with the prepared handoff; automatic cross-assistant dispatch is not implemented.
 
 The progress bar counts verified work, not elapsed time. A source/approval/Claude wait stops the bar and names the next action. Only verified live production reaches 100%.
 
@@ -30,7 +30,7 @@ The progress bar counts verified work, not elapsed time. A source/approval/Claud
 
 ## Sunday watch and independent weekly lanes
 
-The approved readiness checkpoints are **Sunday 18:00 and 21:00; Monday 00:30 and 08:30, America/New_York**. The watch checks the relevant roster results on TA, requests Start once per competition week, and never treats notification delivery as approval. Sunday Start is provisional until Monday cutoff and actual TE publication are verified.
+The approved readiness checkpoints are **Sunday 18:00 and 21:00; Monday 00:30 and 08:30, America/New_York**. The watch checks the relevant roster results on TA, requests Start once per competition week, and never treats notification delivery as approval. Sunday Start is provisional until Monday cutoff and the actual dated Monday rankings (ATP Race pages saved by Patrick, BALLDONTLIE ranking) are verified.
 
 **Notification activation is pending the pilot.** Documentation and inactive schedule suggestions do not prove unattended TA access or iPhone delivery. The computer/app, source adapter, private state and real phone delivery/deduplication tests must pass before activation. See [readiness and notification pilot](docs/notification-pilot.md).
 
@@ -43,7 +43,7 @@ The Start request can include the pending UTR value/week input so no separate pi
 
 ## Authority and ownership
 
-TA displayed Serve/Return tables own match statistics; complete TA Elo/yElo reports own ratings; Tennis Explorer owns Race/ATP rankings; approved rules and transfers own league scoring. Preserve blanks, actual publication dates and earned outgoing credit. Thirty active selections do not imply 30 public rows: resolve the current complete active/archived set from the registry and ledger.
+TA displayed Serve/Return tables own match statistics; complete TA Elo/yElo reports own ratings; hand-saved ATP Race pages own Race points and BALLDONTLIE's free tier owns the ATP ranking from the 2027 season (Tennis Explorer, closed 16 December 2026, owns earlier snapshots); approved rules and transfers own league scoring. Preserve blanks, actual publication dates and earned outgoing credit. Thirty active selections do not imply 30 public rows: resolve the current complete active/archived set from the registry and ledger.
 
 After approval, the immutable source/release snapshot and six commit hashes are the authority. A later volatile LIVE import outage is a maintenance warning, not a reason to revoke an unchanged frozen release. A real correction creates a linked revision and renewed affected review.
 
