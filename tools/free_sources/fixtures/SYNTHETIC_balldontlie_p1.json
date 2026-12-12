@@ -1,0 +1,7 @@
+{"_note": "SYNTHETIC test fixture shaped like BALLDONTLIE docs; not a real response",
+ "data": [
+  {"id": 1, "player": {"id": 11, "first_name": "Player", "last_name": "Alpha"}, "rank": 1, "points": 11000, "movement": 0, "ranking_date": "2026-12-28"},
+  {"id": 2, "player": {"id": 12, "first_name": "Félix", "last_name": "Auger-Aliassime"}, "rank": 2, "points": 8000, "movement": 1, "ranking_date": "2026-12-28"},
+  {"id": 3, "player": {"id": 13, "first_name": "Jan-Lennard", "last_name": "Struff"}, "rank": 3, "points": 6000, "movement": -1, "ranking_date": "2026-12-28"}
+ ],
+ "meta": {"next_cursor": null, "per_page": 100}}
